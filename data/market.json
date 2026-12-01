@@ -1,242 +1,241 @@
 {
-  "last_scan": "2026-12-01T23:01:40.343809+00:00",
+  "last_scan": "2026-12-01T23:10:04.992453+00:00",
   "status": "partial",
   "sources": {
     "FDA": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "SEC EDGAR": {
-      "status": "unavailable",
-      "error": "HTTP Error 403: Forbidden",
-      "cached": false,
-      "last_success": null
+      "status": "success",
+      "count": 100,
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News NVDA": {
       "status": "success",
       "count": 17,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News AMD": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News SMCI": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News INTC": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News INFQ": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News SOUN": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News BBAI": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News QBTS": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News RGTI": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News IONQ": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CAPR": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News FLGT": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News VERU": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News MDWD": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CHPT": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News PLUG": {
       "status": "success",
       "count": 16,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News HUT": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News SMR": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News OKLO": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News VSNT": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News NIO": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News BULL": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News SOFI": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News RKLB": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CAVA": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CB": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBAN": {
       "status": "success",
       "count": 17,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBAT": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBC": {
       "status": "success",
       "count": 15,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBFV": {
       "status": "success",
       "count": 15,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBIO": {
       "status": "success",
       "count": 14,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBK": {
       "status": "success",
       "count": 14,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBL": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBLL": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBNA": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBNK": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBRE": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBRL": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBRS": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBSH": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBT": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBU": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CBUS": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CC": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CCAP": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CCAQ": {
       "status": "unavailable",
@@ -247,17 +246,17 @@
     "News CCB": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "News CCBG": {
       "status": "success",
       "count": 16,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     },
     "Market quotes": {
       "status": "partial",
       "count": 37,
-      "last_success": "2026-12-01T23:01:40.343809+00:00"
+      "last_success": "2026-12-01T23:10:04.992453+00:00"
     }
   },
   "results": {
@@ -443,7 +442,908 @@
         "verification": "Official feed"
       }
     ],
-    "SEC EDGAR": [],
+    "SEC EDGAR": [
+      {
+        "title": "8-K - VIVOS INC (0001449349) (Filer)",
+        "published": "2026-12-01T17:30:11-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1449349/000149315226054870/0001493152-26-054870-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Breeze Acquisition Corp. II (0002095443) (Filer)",
+        "published": "2026-12-01T17:28:34-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/2095443/000121390026125564/0001213900-26-125564-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - VenHub Global, Inc. (0001972234) (Filer)",
+        "published": "2026-12-01T17:28:30-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1972234/000121390026125563/0001213900-26-125563-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Cherry Hill Mortgage Investment Corp (0001571776) (Filer)",
+        "published": "2026-12-01T17:26:55-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126046404/0001140361-26-046404-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - GENERATION INCOME PROPERTIES, INC. (0001651721) (Filer)",
+        "published": "2026-12-01T17:26:48-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1651721/000119312526483931/0001193125-26-483931-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - T3 Defense Inc. (0001787518) (Filer)",
+        "published": "2026-12-01T17:25:38-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1787518/000118518526005713/0001185185-26-005713-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Valaris Ltd (0000314808) (Filer)",
+        "published": "2026-12-01T17:20:47-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/314808/000114036126046401/0001140361-26-046401-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Transocean Ltd. (0001451505) (Filer)",
+        "published": "2026-12-01T17:20:42-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1451505/000110465926133435/0001104659-26-133435-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Rexford Industrial Realty, Inc. (0001571283) (Filer)",
+        "published": "2026-12-01T17:19:37-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1571283/000157128326000067/0001571283-26-000067-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - EPLUS INC (0001022408) (Filer)",
+        "published": "2026-12-01T17:18:55-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1022408/000102240826000138/0001022408-26-000138-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Chiron Real Estate Inc. (0001533615) (Filer)",
+        "published": "2026-12-01T17:17:15-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026076537/0001628280-26-076537-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Apimeds Pharmaceuticals US, Inc. (0001894525) (Filer)",
+        "published": "2026-12-01T17:16:03-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026125548/0001213900-26-125548-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - MN8 Energy Holdings LLC (0002136853) (Filer)",
+        "published": "2026-12-01T17:15:46-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/0002136853-26-000005-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - TECHPRECISION CORP (0001328792) (Filer)",
+        "published": "2026-12-01T17:15:37-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926133426/0001104659-26-133426-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Beam Global (0001398805) (Filer)",
+        "published": "2026-12-01T17:14:43-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1398805/000143774926038587/0001437749-26-038587-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - RAYONIER ADVANCED MATERIALS INC. (0001597672) (Filer)",
+        "published": "2026-12-01T17:13:16-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1597672/000114036126046395/0001140361-26-046395-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - HALLADOR ENERGY CO (0000788965) (Filer)",
+        "published": "2026-12-01T17:10:30-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026076529/0001628280-26-076529-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Klaviyo, Inc. (0001835830) (Filer)",
+        "published": "2026-12-01T17:07:12-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1835830/000183583026000049/0001835830-26-000049-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Innovative Eyewear Inc (0001808377) (Filer)",
+        "published": "2026-12-01T17:05:43-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1808377/000182912626013006/0001829126-26-013006-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Liberty Latin America Ltd. (0001712184) (Filer)",
+        "published": "2026-12-01T17:04:58-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1712184/000171218426000173/0001712184-26-000173-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Jasper Therapeutics, Inc. (0001788028) (Filer)",
+        "published": "2026-12-01T17:03:48-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026125536/0001213900-26-125536-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K/A - ADOBE INC. (0000796343) (Filer)",
+        "published": "2026-12-01T17:03:25-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000175/0000796343-26-000175-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - BLACKBAUD INC (0001280058) (Filer)",
+        "published": "2026-12-01T17:02:59-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1280058/000128005826000035/0001280058-26-000035-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Sadot Group Inc. (0001701756) (Filer)",
+        "published": "2026-12-01T17:00:50-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1701756/000173112226001508/0001731122-26-001508-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - NIOCORP DEVELOPMENTS LTD (0001512228) (Filer)",
+        "published": "2026-12-01T17:00:30-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1512228/000153949726003139/0001539497-26-003139-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Personalis, Inc. (0001527753) (Filer)",
+        "published": "2026-12-01T16:59:25-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526483844/0001193125-26-483844-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - BRC Group Holdings, Inc. (0001464790) (Filer)",
+        "published": "2026-12-01T16:57:32-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1464790/000121390026125525/0001213900-26-125525-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - VanEck Ethereum ETF (0001860788) (Filer)",
+        "published": "2026-12-01T16:56:15-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1860788/000186078826000008/0001860788-26-000008-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K/A - Benchmark 2026-V25 Mortgage Trust (0002155221) (Filer)",
+        "published": "2026-12-01T16:53:31-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/2155221/000153949726003138/0001539497-26-003138-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - SPIRE INC (0001126956) (Filer)",
+        "published": "2026-12-01T16:53:30-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526483833/0001193125-26-483833-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - SPIRE ALABAMA INC (0000003146) (Filer)",
+        "published": "2026-12-01T16:53:30-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/3146/000119312526483833/0001193125-26-483833-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Enhanced Group Inc. (0001956439) (Filer)",
+        "published": "2026-12-01T16:53:07-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1956439/000162828026076523/0001628280-26-076523-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - VanEck Bitcoin ETF (0001838028) (Filer)",
+        "published": "2026-12-01T16:52:37-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1838028/000183802826000011/0001838028-26-000011-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K12B - Brookfield Corp Ltd. (0002161815) (Filer)",
+        "published": "2026-12-01T16:49:31-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133401/0001104659-26-133401-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - VISTA GOLD CORP (0000783324) (Filer)",
+        "published": "2026-12-01T16:47:30-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/783324/000110465926133398/0001104659-26-133398-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Regional Management Corp. (0001519401) (Filer)",
+        "published": "2026-12-01T16:46:11-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1519401/000119312526483823/0001193125-26-483823-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Versant Media Group, Inc. (0002067876) (Filer)",
+        "published": "2026-12-01T16:45:31-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000054/0002067876-26-000054-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Apple Hospitality REIT, Inc. (0001418121) (Filer)",
+        "published": "2026-12-01T16:45:26-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1418121/000119312526483822/0001193125-26-483822-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Centurion Acquisition Corp. (0002010930) (Filer)",
+        "published": "2026-12-01T16:44:23-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/2010930/000121390026125518/0001213900-26-125518-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - F&G Annuities & Life, Inc. (0001934850) (Filer)",
+        "published": "2026-12-01T16:42:49-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1934850/000193485026000139/0001934850-26-000139-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - RUSH ENTERPRISES INC \\TX\\ (0001012019) (Filer)",
+        "published": "2026-12-01T16:42:42-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1012019/000143774926038580/0001437749-26-038580-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Shoals Technologies Group, Inc. (0001831651) (Filer)",
+        "published": "2026-12-01T16:42:40-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000127/0001831651-26-000127-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - JELD-WEN Holding, Inc. (0001674335) (Filer)",
+        "published": "2026-12-01T16:42:11-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1674335/000167433526000146/0001674335-26-000146-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Gaming & Leisure Properties, Inc. (0001575965) (Filer)",
+        "published": "2026-12-01T16:41:47-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1575965/000119312526483814/0001193125-26-483814-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - BITGO HOLDINGS, INC. (0001740604) (Filer)",
+        "published": "2026-12-01T16:41:34-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1740604/000174060426000073/0001740604-26-000073-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Monster Beverage Corp (0000865752) (Filer)",
+        "published": "2026-12-01T16:40:55-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926133389/0001104659-26-133389-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Vivakor, Inc. (0001450704) (Filer)",
+        "published": "2026-12-01T16:39:56-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1450704/000182912626013002/0001829126-26-013002-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Tempus AI, Inc. (0001717115) (Filer)",
+        "published": "2026-12-01T16:39:51-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526483808/0001193125-26-483808-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - EQT Exeter Real Estate Income Trust, Inc. (0001946997) (Filer)",
+        "published": "2026-12-01T16:38:51-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1946997/000119312526483804/0001193125-26-483804-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - SmartStop Self Storage REIT, Inc. (0001585389) (Filer)",
+        "published": "2026-12-01T16:37:31-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1585389/000119312526483800/0001193125-26-483800-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - TITAN INTERNATIONAL INC (0000899751) (Filer)",
+        "published": "2026-12-01T16:35:33-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/899751/000089975126000091/0000899751-26-000091-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Stellus Private Credit BDC (0001901037) (Filer)",
+        "published": "2026-12-01T16:33:23-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1901037/000110465926133380/0001104659-26-133380-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - MASTEC INC (0000015615) (Filer)",
+        "published": "2026-12-01T16:33:10-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/15615/000119312526483788/0001193125-26-483788-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Rain Enhancement Technologies Holdco, Inc. (0002028293) (Filer)",
+        "published": "2026-12-01T16:30:39-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/2028293/000121390026125508/0001213900-26-125508-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - North Haven Net REIT (0001999784) (Filer)",
+        "published": "2026-12-01T16:30:15-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1999784/000199978426000087/0001999784-26-000087-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - iSpecimen Inc. (0001558569) (Filer)",
+        "published": "2026-12-01T16:30:13-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026125504/0001213900-26-125504-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Vistance Networks, Inc. (0001517228) (Filer)",
+        "published": "2026-12-01T16:30:13-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517228/000119312526483773/0001193125-26-483773-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - JOHNSON & JOHNSON (0000200406) (Filer)",
+        "published": "2026-12-01T16:28:21-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/0000200406-26-000201-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - ROCKWELL AUTOMATION, INC (0001024478) (Filer)",
+        "published": "2026-12-01T16:27:52-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1024478/000119312526483761/0001193125-26-483761-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K/A - Scilex Holding Co (0001820190) (Filer)",
+        "published": "2026-12-01T16:26:44-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1820190/000119312526483756/0001193125-26-483756-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - STEWART INFORMATION SERVICES CORP (0000094344) (Filer)",
+        "published": "2026-12-01T16:25:27-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/94344/000110465926133368/0001104659-26-133368-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Chenghe Acquisition III Co. (0002047177) (Filer)",
+        "published": "2026-12-01T16:25:09-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/2047177/000121390026125499/0001213900-26-125499-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Verde Clean Fuels, Inc. (0001841425) (Filer)",
+        "published": "2026-12-01T16:24:48-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1841425/000162828026076490/0001628280-26-076490-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Exodus Movement, Inc. (0001821534) (Filer)",
+        "published": "2026-12-01T16:24:22-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1821534/000162828026076489/0001628280-26-076489-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Stimcell Energetics Inc. (0001493712) (Filer)",
+        "published": "2026-12-01T16:23:38-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1493712/000149371226000016/0001493712-26-000016-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Watermark Utilities (0001035201) (Filer)",
+        "published": "2026-12-01T16:23:00-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1035201/000110465926133362/0001104659-26-133362-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - FIRST KEYSTONE CORP (0000737875) (Filer)",
+        "published": "2026-12-01T16:22:28-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/737875/000073787526000043/0000737875-26-000043-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Core Natural Resources, Inc. (0001710366) (Filer)",
+        "published": "2026-12-01T16:21:02-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000071/0001710366-26-000071-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - EAGLE FINANCIAL SERVICES INC (0000880641) (Filer)",
+        "published": "2026-12-01T16:20:50-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/880641/000119312526483748/0001193125-26-483748-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - JBS N.V. (0001791942) (Filer)",
+        "published": "2026-12-01T16:20:39-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026125494/0001213900-26-125494-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - EVEREST REINSURANCE HOLDINGS INC (0000914748) (Filer)",
+        "published": "2026-12-01T16:20:07-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/914748/000091474826000015/0000914748-26-000015-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Creative Media & Community Trust Corp (0000908311) (Filer)",
+        "published": "2026-12-01T16:20:06-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/908311/000090831126000116/0000908311-26-000116-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Summit Hotel Properties, Inc. (0001497645) (Filer)",
+        "published": "2026-12-01T16:19:13-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1497645/000110465926133360/0001104659-26-133360-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - BOSTON SCIENTIFIC CORP (0000885725) (Filer)",
+        "published": "2026-12-01T16:18:57-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - CAPITAL SOUTHWEST CORP (0000017313) (Filer)",
+        "published": "2026-12-01T16:16:44-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/17313/000001731326000173/0000017313-26-000173-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Ryerson Holding Corp (0001481582) (Filer)",
+        "published": "2026-12-01T16:16:22-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1481582/000119312526483741/0001193125-26-483741-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - OOMA INC (0001327688) (Filer)",
+        "published": "2026-12-01T16:16:12-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/0001327688-26-000023-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - AIR INDUSTRIES GROUP (0001009891) (Filer)",
+        "published": "2026-12-01T16:15:43-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026125483/0001213900-26-125483-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - John Marshall Bancorp, Inc. (0001710482) (Filer)",
+        "published": "2026-12-01T16:15:09-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710482/000110465926133352/0001104659-26-133352-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Coca-Cola Consolidated, Inc. (0000317540) (Filer)",
+        "published": "2026-12-01T16:13:40-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026076477/0001628280-26-076477-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Gitlab Inc. (0001653482) (Filer)",
+        "published": "2026-12-01T16:13:10-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/0001628280-26-076476-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K12B - INFINITY NATURAL RESOURCES, INC. (0002029118) (Filer)",
+        "published": "2026-12-01T16:11:38-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/2029118/000202911826000145/0002029118-26-000145-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Credo Technology Group Holding Ltd (0001807794) (Filer)",
+        "published": "2026-12-01T16:11:31-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/0001628280-26-076473-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Cerence Inc. (0001768267) (Filer)",
+        "published": "2026-12-01T16:09:40-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076471/0001628280-26-076471-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Perspective Therapeutics, Inc. (0000728387) (Filer)",
+        "published": "2026-12-01T16:08:12-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526483713/0001193125-26-483713-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - EASTGROUP PROPERTIES INC (0000049600) (Filer)",
+        "published": "2026-12-01T16:07:48-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/49600/000162828026076467/0001628280-26-076467-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - DARDEN RESTAURANTS INC (0000940944) (Filer)",
+        "published": "2026-12-01T16:07:26-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000063/0000940944-26-000063-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - nCino, Inc. (0001902733) (Filer)",
+        "published": "2026-12-01T16:07:22-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000126/0001902733-26-000126-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Asana, Inc. (0001477720) (Filer)",
+        "published": "2026-12-01T16:07:00-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/0001628280-26-076465-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - SIMON PROPERTY GROUP L P (0001022344) (Filer)",
+        "published": "2026-12-01T16:06:59-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1022344/000110465926133343/0001104659-26-133343-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Trump Media & Technology Group Corp. (0001849635) (Filer)",
+        "published": "2026-12-01T16:06:29-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038576/0001437749-26-038576-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - MongoDB, Inc. (0001441816) (Filer)",
+        "published": "2026-12-01T16:06:27-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/0001628280-26-076462-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Macquarie Energy Transition Infrastructure Fund, L.P. (0002062936) (Filer)",
+        "published": "2026-12-01T16:06:12-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/2062936/000119312526483697/0001193125-26-483697-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Marvell Technology, Inc. (0001835632) (Filer)",
+        "published": "2026-12-01T16:06:11-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - LINDE PLC (0001707925) (Filer)",
+        "published": "2026-12-01T16:06:00-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/0001193125-26-483696-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - DELUXE CORP (0000027996) (Filer)",
+        "published": "2026-12-01T16:05:33-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/27996/000110465926133331/0001104659-26-133331-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Unusual Machines, Inc. (0001956955) (Filer)",
+        "published": "2026-12-01T16:05:32-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1956955/000168316826009209/0001683168-26-009209-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - MidCap Financial Investment Corp (0001278752) (Filer)",
+        "published": "2026-12-01T16:05:32-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1278752/000119312526483690/0001193125-26-483690-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Mativ Holdings, Inc. (0001000623) (Filer)",
+        "published": "2026-12-01T16:05:25-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1000623/000100062326000080/0001000623-26-000080-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      },
+      {
+        "title": "8-K - Nano Nuclear Energy Inc. (0001923891) (Filer)",
+        "published": "2026-12-01T16:05:15-05:00",
+        "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054842/0001493152-26-054842-index.htm",
+        "source": "SEC EDGAR",
+        "feed": "SEC EDGAR",
+        "ticker": null,
+        "verification": "Official filing index"
+      }
+    ],
     "News NVDA": [
       {
         "title": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.",
@@ -455,9 +1355,27 @@
         "verification": "Headline only; verify publisher"
       },
       {
+        "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+        "published": "Tue, 01 Dec 2026 22:22:50 +0000",
+        "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
+        "source": "News NVDA",
+        "feed": "News NVDA",
+        "ticker": "NVDA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
         "title": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
         "published": "Tue, 01 Dec 2026 22:08:26 +0000",
         "url": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html?.tsrc=rss",
+        "source": "News NVDA",
+        "feed": "News NVDA",
+        "ticker": "NVDA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
+        "published": "Tue, 01 Dec 2026 22:54:47 +0000",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7?.tsrc=rss",
         "source": "News NVDA",
         "feed": "News NVDA",
         "ticker": "NVDA",
@@ -485,6 +1403,15 @@
         "title": "Jensen Huang\u2019s Denny\u2019s Plaque Still Says $1 Trillion. It\u2019s Back on the Wall, Nvidia Is Worth More Than 3 Times That and He Faces Congress This Week",
         "published": "Tue, 01 Dec 2026 22:23:00 +0000",
         "url": "https://247wallst.com/investing/2026/12/01/jensen-huangs-dennys-plaque-still-says-1-trillion-its-back-on-the-wall-nvidia-is-worth-more-than-3-times-that-and-he-faces-congress-this-week/?.tsrc=rss",
+        "source": "News NVDA",
+        "feed": "News NVDA",
+        "ticker": "NVDA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "Nvidia Touts Space Computers, US Production at DC Event",
+        "published": "Tue, 01 Dec 2026 22:19:34 +0000",
+        "url": "https://finance.yahoo.com/video/nvidia-touts-space-computers-us-221934082.html?.tsrc=rss",
         "source": "News NVDA",
         "feed": "News NVDA",
         "ticker": "NVDA",
@@ -570,36 +1497,27 @@
         "feed": "News NVDA",
         "ticker": "NVDA",
         "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "The Best 3 Tech Stocks to Buy for 2027",
-        "published": "Tue, 01 Dec 2026 21:57:01 +0000",
-        "url": "https://www.fool.com/investing/2026/12/01/the-best-3-tech-stocks-to-buy-for-2027/?.tsrc=rss",
-        "source": "News NVDA",
-        "feed": "News NVDA",
-        "ticker": "NVDA",
-        "verification": "Headline only; verify publisher"
-      },
+      }
+    ],
+    "News AMD": [
       {
         "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
         "published": "Tue, 01 Dec 2026 22:22:50 +0000",
         "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
-        "source": "News NVDA",
-        "feed": "News NVDA",
-        "ticker": "NVDA",
+        "source": "News AMD",
+        "feed": "News AMD",
+        "ticker": "AMD",
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Nvidia Touts Space Computers, US Production at DC Event",
-        "published": "Tue, 01 Dec 2026 22:19:34 +0000",
-        "url": "https://finance.yahoo.com/video/nvidia-touts-space-computers-us-221934082.html?.tsrc=rss",
-        "source": "News NVDA",
-        "feed": "News NVDA",
-        "ticker": "NVDA",
+        "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
+        "published": "Tue, 01 Dec 2026 22:54:47 +0000",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7?.tsrc=rss",
+        "source": "News AMD",
+        "feed": "News AMD",
+        "ticker": "AMD",
         "verification": "Headline only; verify publisher"
-      }
-    ],
-    "News AMD": [
+      },
       {
         "title": "Update: US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
         "published": "Tue, 01 Dec 2026 22:14:03 +0000",
@@ -718,15 +1636,6 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Jensen Huang Testifies Before Congress With NVIDIA Down 31% in a Month. What\u2019s at Stake for Shareholders",
-        "published": "Tue, 01 Dec 2026 18:33:26 +0000",
-        "url": "https://247wallst.com/investing/2026/12/01/jensen-huang-testifies-before-congress-with-nvidia-down-31-in-a-month-whats-at-stake-for-shareholders/?.tsrc=rss",
-        "source": "News AMD",
-        "feed": "News AMD",
-        "ticker": "AMD",
-        "verification": "Headline only; verify publisher"
-      },
-      {
         "title": "Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company",
         "published": "Tue, 01 Dec 2026 21:28:06 +0000",
         "url": "https://www.ibtimes.com/stocks-rise-ai-trade-nvidia-us-stake-report-3810381?.tsrc=rss",
@@ -766,15 +1675,6 @@
         "title": "Stock Market Today, Dec. 1: Marvell Technology Surges 6% Ahead of Earnings on AI Infrastructure Demand",
         "published": "Tue, 01 Dec 2026 22:15:59 +0000",
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/?.tsrc=rss",
-        "source": "News AMD",
-        "feed": "News AMD",
-        "ticker": "AMD",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-        "published": "Tue, 01 Dec 2026 22:22:50 +0000",
-        "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
         "source": "News AMD",
         "feed": "News AMD",
         "ticker": "AMD",
@@ -2630,18 +3530,9 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Veru Teams Up With Novo Nordisk for Obesity Combination Therapy Trial (VERU)",
-        "published": "Thu, 04 Jun 2026 14:22:56 +0000",
-        "url": "https://investorshub.advfn.com/market-news/article/29805/veru-teams-up-with-novo-nordisk-for-obesity-combination-therapy-trial-veru?.tsrc=rss",
-        "source": "News VERU",
-        "feed": "News VERU",
-        "ticker": "VERU",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Earnings call transcript: Veru Inc Q2 2026 shows improved financials",
-        "published": "Mon, 01 Jun 2026 04:11:24 +0000",
-        "url": "https://stocktwits.com/news-articles/business/others/earnings-call-transcript-veru-inc-q2-2026-shows-improved-financials/cZ0gh0sReu8?.tsrc=rss",
+        "title": "Novo Nordisk Tests Wegovy Combinations In Older Adults With Veru Trial",
+        "published": "Fri, 05 Jun 2026 06:09:13 +0000",
+        "url": "https://finance.yahoo.com/sectors/healthcare/articles/novo-nordisk-tests-wegovy-combinations-060913576.html?.tsrc=rss",
         "source": "News VERU",
         "feed": "News VERU",
         "ticker": "VERU",
@@ -2657,9 +3548,18 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Novo Nordisk Tests Wegovy Combinations In Older Adults With Veru Trial",
-        "published": "Fri, 05 Jun 2026 06:09:13 +0000",
-        "url": "https://finance.yahoo.com/sectors/healthcare/articles/novo-nordisk-tests-wegovy-combinations-060913576.html?.tsrc=rss",
+        "title": "Earnings call transcript: Veru Inc Q2 2026 shows improved financials",
+        "published": "Mon, 01 Jun 2026 04:08:39 +0000",
+        "url": "https://stocktwits.com/news-articles/business/others/earnings-call-transcript-veru-inc-q2-2026-shows-improved-financials/cZ0ghW4ReuF?.tsrc=rss",
+        "source": "News VERU",
+        "feed": "News VERU",
+        "ticker": "VERU",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "Veru Teams Up With Novo Nordisk for Obesity Combination Therapy Trial (VERU)",
+        "published": "Thu, 04 Jun 2026 14:22:56 +0000",
+        "url": "https://investorshub.advfn.com/market-news/article/29805/veru-teams-up-with-novo-nordisk-for-obesity-combination-therapy-trial-veru?.tsrc=rss",
         "source": "News VERU",
         "feed": "News VERU",
         "ticker": "VERU",
@@ -6274,24 +7174,6 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Chain Bridge Bancorp, Inc. (CBNA) Upgraded to Strong Buy: What Does It Mean for the Stock?",
-        "published": "Mon, 08 Jun 2026 16:00:03 +0000",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/chain-bridge-bancorp-inc-cbna-160003500.html?.tsrc=rss",
-        "source": "News CBNA",
-        "feed": "News CBNA",
-        "ticker": "CBNA",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Chain Bridge Bancorp, Inc. (CBNA) Upgraded to Strong Buy: Here's Why",
-        "published": "Fri, 01 May 2026 16:00:02 +0000",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/chain-bridge-bancorp-inc-cbna-160002177.html?.tsrc=rss",
-        "source": "News CBNA",
-        "feed": "News CBNA",
-        "ticker": "CBNA",
-        "verification": "Headline only; verify publisher"
-      },
-      {
         "title": "Strength Seen in Chain Bridge Bancorp, Inc. (CBNA): Can Its 8.5% Jump Turn into More Strength?",
         "published": "Mon, 22 Jun 2026 09:33:00 +0000",
         "url": "https://finance.yahoo.com/markets/stocks/articles/strength-seen-chain-bridge-bancorp-093300033.html?.tsrc=rss",
@@ -6304,6 +7186,24 @@
         "title": "Surging Earnings Estimates Signal Upside for Chain Bridge Bancorp, Inc. (CBNA) Stock",
         "published": "Fri, 01 May 2026 16:20:02 +0000",
         "url": "https://finance.yahoo.com/markets/stocks/articles/surging-earnings-estimates-signal-upside-162002823.html?.tsrc=rss",
+        "source": "News CBNA",
+        "feed": "News CBNA",
+        "ticker": "CBNA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "Chain Bridge Bancorp, Inc. (CBNA) Upgraded to Strong Buy: What Does It Mean for the Stock?",
+        "published": "Mon, 08 Jun 2026 16:00:03 +0000",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/chain-bridge-bancorp-inc-cbna-160003500.html?.tsrc=rss",
+        "source": "News CBNA",
+        "feed": "News CBNA",
+        "ticker": "CBNA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "Chain Bridge Bancorp, Inc. (CBNA) Upgraded to Strong Buy: Here's Why",
+        "published": "Fri, 01 May 2026 16:00:02 +0000",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/chain-bridge-bancorp-inc-cbna-160002177.html?.tsrc=rss",
         "source": "News CBNA",
         "feed": "News CBNA",
         "ticker": "CBNA",
@@ -6912,6 +7812,15 @@
     ],
     "News CBRS": [
       {
+        "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+        "published": "Tue, 01 Dec 2026 22:22:50 +0000",
+        "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
+        "source": "News CBRS",
+        "feed": "News CBRS",
+        "ticker": "CBRS",
+        "verification": "Headline only; verify publisher"
+      },
+      {
         "title": "CBRS Pares Some Nvidia Deal Gains After Amazon Unveils Chip System To Go \u2018Head-To-Head\u2019 With Cerebras",
         "published": "Tue, 01 Dec 2026 21:58:55 +0000",
         "url": "https://stocktwits.com/news-articles/markets/equity/cbrs-pares-some-nvidia-deal-gains-after-amazon-unveils-chip-system-to-go-head-to-head-with-cerebras/cNP6ofgR9YI?.tsrc=rss",
@@ -7077,15 +7986,6 @@
         "title": "Chip stocks rise amid Jensen Huang's appearance before Congress",
         "published": "Tue, 01 Dec 2026 14:05:20 +0000",
         "url": "https://finance.yahoo.com/markets/article/chip-stocks-rise-amid-jensen-huangs-appearance-before-congress-140520046.html?.tsrc=rss",
-        "source": "News CBRS",
-        "feed": "News CBRS",
-        "ticker": "CBRS",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-        "published": "Tue, 01 Dec 2026 22:22:50 +0000",
-        "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
         "source": "News CBRS",
         "feed": "News CBRS",
         "ticker": "CBRS",
@@ -9717,9 +10617,33 @@
           "reason": "Headline heuristic; relevance and impact require original-source review"
         },
         {
+          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+          "published": "Tue, 01 Dec 2026 22:22:50 +0000",
+          "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
+          "source": "News NVDA",
+          "feed": "News NVDA",
+          "ticker": "NVDA",
+          "verification": "Headline only; verify publisher",
+          "impact": 5,
+          "direction": "neutral",
+          "reason": "Headline heuristic; relevance and impact require original-source review"
+        },
+        {
           "title": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
           "published": "Tue, 01 Dec 2026 22:08:26 +0000",
           "url": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html?.tsrc=rss",
+          "source": "News NVDA",
+          "feed": "News NVDA",
+          "ticker": "NVDA",
+          "verification": "Headline only; verify publisher",
+          "impact": 5,
+          "direction": "neutral",
+          "reason": "Headline heuristic; relevance and impact require original-source review"
+        },
+        {
+          "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
+          "published": "Tue, 01 Dec 2026 22:54:47 +0000",
+          "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7?.tsrc=rss",
           "source": "News NVDA",
           "feed": "News NVDA",
           "ticker": "NVDA",
@@ -9756,6 +10680,18 @@
           "title": "Jensen Huang\u2019s Denny\u2019s Plaque Still Says $1 Trillion. It\u2019s Back on the Wall, Nvidia Is Worth More Than 3 Times That and He Faces Congress This Week",
           "published": "Tue, 01 Dec 2026 22:23:00 +0000",
           "url": "https://247wallst.com/investing/2026/12/01/jensen-huangs-dennys-plaque-still-says-1-trillion-its-back-on-the-wall-nvidia-is-worth-more-than-3-times-that-and-he-faces-congress-this-week/?.tsrc=rss",
+          "source": "News NVDA",
+          "feed": "News NVDA",
+          "ticker": "NVDA",
+          "verification": "Headline only; verify publisher",
+          "impact": 5,
+          "direction": "neutral",
+          "reason": "Headline heuristic; relevance and impact require original-source review"
+        },
+        {
+          "title": "Nvidia Touts Space Computers, US Production at DC Event",
+          "published": "Tue, 01 Dec 2026 22:19:34 +0000",
+          "url": "https://finance.yahoo.com/video/nvidia-touts-space-computers-us-221934082.html?.tsrc=rss",
           "source": "News NVDA",
           "feed": "News NVDA",
           "ticker": "NVDA",
@@ -9811,30 +10747,6 @@
           "impact": 5,
           "direction": "neutral",
           "reason": "Headline heuristic; relevance and impact require original-source review"
-        },
-        {
-          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-          "published": "Tue, 01 Dec 2026 22:22:50 +0000",
-          "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
-          "source": "News NVDA",
-          "feed": "News NVDA",
-          "ticker": "NVDA",
-          "verification": "Headline only; verify publisher",
-          "impact": 5,
-          "direction": "neutral",
-          "reason": "Headline heuristic; relevance and impact require original-source review"
-        },
-        {
-          "title": "Nvidia Touts Space Computers, US Production at DC Event",
-          "published": "Tue, 01 Dec 2026 22:19:34 +0000",
-          "url": "https://finance.yahoo.com/video/nvidia-touts-space-computers-us-221934082.html?.tsrc=rss",
-          "source": "News NVDA",
-          "feed": "News NVDA",
-          "ticker": "NVDA",
-          "verification": "Headline only; verify publisher",
-          "impact": 5,
-          "direction": "neutral",
-          "reason": "Headline heuristic; relevance and impact require original-source review"
         }
       ],
       "events": [],
@@ -9863,7 +10775,7 @@
           "break_even": 222.14,
           "symbol": "NVDA261218C00222000",
           "last_trade": "2026-12-01 20:38:39+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.090444+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.641309+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -9884,7 +10796,7 @@
           "break_even": 210.24,
           "symbol": "NVDA261218C00210000",
           "last_trade": "2026-12-01 20:58:07+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.090173+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.641071+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -9905,7 +10817,7 @@
           "break_even": 119.57,
           "symbol": "NVDA261218P00120000",
           "last_trade": "2026-12-01 20:59:07+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.098552+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.648285+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -9926,7 +10838,7 @@
           "break_even": 117.63,
           "symbol": "NVDA261218P00118000",
           "last_trade": "2026-12-01 19:53:00+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.098491+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.648233+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -9947,7 +10859,7 @@
           "break_even": 104.84,
           "symbol": "NVDA261218P00105000",
           "last_trade": "2026-12-01 20:55:06+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.098108+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.647905+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -9968,7 +10880,7 @@
           "break_even": 114.7,
           "symbol": "NVDA261218P00115000",
           "last_trade": "2026-12-01 20:56:11+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.098407+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.648162+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -9989,7 +10901,7 @@
           "break_even": 114.57,
           "symbol": "NVDA261224P00115000",
           "last_trade": "2026-12-01 20:49:08+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.213304+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.774656+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10010,7 +10922,7 @@
           "break_even": 200.42,
           "symbol": "NVDA261218C00200000",
           "last_trade": "2026-12-01 20:59:50+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.090039+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.640963+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10031,7 +10943,7 @@
           "break_even": 220.24,
           "symbol": "NVDA261224C00220000",
           "last_trade": "2026-12-01 20:57:56+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.212300+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.773779+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10052,7 +10964,7 @@
           "break_even": 109.78,
           "symbol": "NVDA261218P00110000",
           "last_trade": "2026-12-01 20:57:47+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.098245+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.648023+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10073,7 +10985,7 @@
           "break_even": 109.69,
           "symbol": "NVDA261224P00110000",
           "last_trade": "2026-12-01 20:49:08+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.213262+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.774619+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10094,7 +11006,7 @@
           "break_even": 215.3,
           "symbol": "NVDA261224C00215000",
           "last_trade": "2026-12-01 20:56:59+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.212249+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.773735+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10115,7 +11027,7 @@
           "break_even": 230.1,
           "symbol": "NVDA261218C00230000",
           "last_trade": "2026-12-01 20:56:59+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.090628+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.641460+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10136,7 +11048,7 @@
           "break_even": 245.09,
           "symbol": "NVDA261224C00245000",
           "last_trade": "2026-12-01 20:41:41+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.212455+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.773918+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10157,7 +11069,7 @@
           "break_even": 112.74,
           "symbol": "NVDA261218P00113000",
           "last_trade": "2026-12-01 20:36:30+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.098346+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.648109+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10178,7 +11090,7 @@
           "break_even": 230.16,
           "symbol": "NVDA261224C00230000",
           "last_trade": "2026-12-01 20:57:39+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.212367+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.773844+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10199,7 +11111,7 @@
           "break_even": 110.77,
           "symbol": "NVDA261218P00111000",
           "last_trade": "2026-12-01 18:15:43+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.098284+00:00",
+          "retrieved_at": "2026-12-01T23:10:15.648057+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10216,6 +11128,18 @@
     },
     "AMD": {
       "news": [
+        {
+          "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus",
+          "published": "Tue, 01 Dec 2026 22:54:47 +0000",
+          "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7?.tsrc=rss",
+          "source": "News AMD",
+          "feed": "News AMD",
+          "ticker": "AMD",
+          "verification": "Headline only; verify publisher",
+          "impact": 5,
+          "direction": "neutral",
+          "reason": "Headline heuristic; relevance and impact require original-source review"
+        },
         {
           "title": "AMD\u2019s AI Growth Could Outrun Wall Street\u2019s Forecasts",
           "published": "Tue, 01 Dec 2026 21:46:00 +0000",
@@ -10433,7 +11357,7 @@
           "break_even": 35.11,
           "symbol": "SMCI261218C00035000",
           "last_trade": "2026-12-01 20:58:23+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.708967+00:00",
+          "retrieved_at": "2026-12-01T23:10:16.606390+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10454,7 +11378,7 @@
           "break_even": 33.2,
           "symbol": "SMCI261218C00033000",
           "last_trade": "2026-12-01 20:42:12+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.708892+00:00",
+          "retrieved_at": "2026-12-01T23:10:16.606326+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10534,7 +11458,7 @@
           "break_even": 77.93,
           "symbol": "INTC261218C00077500",
           "last_trade": "2026-12-01 20:59:48+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.717745+00:00",
+          "retrieved_at": "2026-12-01T23:10:16.414661+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10555,7 +11479,7 @@
           "break_even": 80.29,
           "symbol": "INTC261218C00080000",
           "last_trade": "2026-12-01 20:59:27+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.717793+00:00",
+          "retrieved_at": "2026-12-01T23:10:16.414704+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10576,7 +11500,7 @@
           "break_even": 49.57,
           "symbol": "INTC261218P00050000",
           "last_trade": "2026-12-01 20:59:04+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.719327+00:00",
+          "retrieved_at": "2026-12-01T23:10:16.415907+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10597,7 +11521,7 @@
           "break_even": 85.24,
           "symbol": "INTC261224C00085000",
           "last_trade": "2026-12-01 20:58:33+00:00",
-          "retrieved_at": "2026-12-01T23:01:50.803778+00:00",
+          "retrieved_at": "2026-12-01T23:10:16.525592+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10781,7 +11705,7 @@
           "break_even": 3.24,
           "symbol": "SOUN261218C00003000",
           "last_trade": "2026-12-01 20:59:15+00:00",
-          "retrieved_at": "2026-12-01T23:01:51.529969+00:00",
+          "retrieved_at": "2026-12-01T23:10:17.345952+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10802,7 +11726,7 @@
           "break_even": 3.6,
           "symbol": "SOUN261224C00003500",
           "last_trade": "2026-12-01 20:56:39+00:00",
-          "retrieved_at": "2026-12-01T23:01:51.724330+00:00",
+          "retrieved_at": "2026-12-01T23:10:17.565791+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10940,7 +11864,7 @@
           "break_even": 7.61,
           "symbol": "QBTS261218P00008000",
           "last_trade": "2026-12-01 20:52:22+00:00",
-          "retrieved_at": "2026-12-01T23:01:52.437565+00:00",
+          "retrieved_at": "2026-12-01T23:10:18.206472+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -11198,7 +12122,7 @@
           "break_even": 35.36,
           "symbol": "IONQ261218C00035000",
           "last_trade": "2026-12-01 20:58:33+00:00",
-          "retrieved_at": "2026-12-01T23:01:53.033367+00:00",
+          "retrieved_at": "2026-12-01T23:10:19.140465+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -11219,7 +12143,7 @@
           "break_even": 22.1,
           "symbol": "IONQ261218P00022500",
           "last_trade": "2026-12-01 20:58:30+00:00",
-          "retrieved_at": "2026-12-01T23:01:53.034488+00:00",
+          "retrieved_at": "2026-12-01T23:10:19.141445+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -11445,7 +12369,7 @@
           "break_even": 0.85,
           "symbol": "CHPT270115C00000500",
           "last_trade": "2025-07-25 19:56:54+00:00",
-          "retrieved_at": "2026-12-01T23:01:54.412749+00:00",
+          "retrieved_at": "2026-12-01T23:10:21.267728+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -11466,7 +12390,7 @@
           "break_even": 1.67,
           "symbol": "CHPT270115C00001500",
           "last_trade": "2025-07-25 19:10:59+00:00",
-          "retrieved_at": "2026-12-01T23:01:54.412838+00:00",
+          "retrieved_at": "2026-12-01T23:10:21.267812+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -11746,7 +12670,7 @@
           "break_even": 4.33,
           "symbol": "SMR261224C00004000",
           "last_trade": "2026-12-01 20:05:19+00:00",
-          "retrieved_at": "2026-12-01T23:01:55.549833+00:00",
+          "retrieved_at": "2026-12-01T23:10:22.691121+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -11767,7 +12691,7 @@
           "break_even": 4.65,
           "symbol": "SMR261224C00004500",
           "last_trade": "2026-12-01 20:58:25+00:00",
-          "retrieved_at": "2026-12-01T23:01:55.549885+00:00",
+          "retrieved_at": "2026-12-01T23:10:22.691165+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -11788,7 +12712,7 @@
           "break_even": 3.55,
           "symbol": "SMR261224P00004000",
           "last_trade": "2026-12-01 20:52:02+00:00",
-          "retrieved_at": "2026-12-01T23:01:55.550445+00:00",
+          "retrieved_at": "2026-12-01T23:10:22.691658+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -11930,6 +12854,18 @@
           "feed": "News VSNT",
           "ticker": "VSNT",
           "verification": "Headline only; verify publisher",
+          "impact": 5,
+          "direction": "neutral",
+          "reason": "Headline heuristic; relevance and impact require original-source review"
+        },
+        {
+          "title": "8-K - Versant Media Group, Inc. (0002067876) (Filer)",
+          "published": "2026-12-01T16:45:31-05:00",
+          "url": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000054/0002067876-26-000054-index.htm",
+          "source": "SEC EDGAR",
+          "feed": "SEC EDGAR",
+          "ticker": null,
+          "verification": "Official filing index",
           "impact": 5,
           "direction": "neutral",
           "reason": "Headline heuristic; relevance and impact require original-source review"
@@ -12192,7 +13128,7 @@
           "break_even": 2.77,
           "symbol": "NIO261218C00002500",
           "last_trade": "2026-12-01 20:50:06+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.055120+00:00",
+          "retrieved_at": "2026-12-01T23:10:23.352092+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12272,7 +13208,7 @@
           "break_even": 4.47,
           "symbol": "BULL261224C00004000",
           "last_trade": "2026-12-01 16:11:01+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.676086+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.265887+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12364,7 +13300,7 @@
           "break_even": 14.87,
           "symbol": "SOFI261218C00014500",
           "last_trade": "2026-12-01 20:59:34+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.776031+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.241076+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12385,7 +13321,7 @@
           "break_even": 13.03,
           "symbol": "SOFI261218P00013500",
           "last_trade": "2026-12-01 20:58:37+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.777376+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.242228+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12406,7 +13342,7 @@
           "break_even": 15.23,
           "symbol": "SOFI261218C00015000",
           "last_trade": "2026-12-01 20:58:37+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.776087+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.241120+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12427,7 +13363,7 @@
           "break_even": 12.64,
           "symbol": "SOFI261224P00013000",
           "last_trade": "2026-12-01 20:56:45+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.861172+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.352671+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12448,7 +13384,7 @@
           "break_even": 12.7,
           "symbol": "SOFI261218P00013000",
           "last_trade": "2026-12-01 20:42:41+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.777338+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.242196+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12469,7 +13405,7 @@
           "break_even": 15.3,
           "symbol": "SOFI261224C00015000",
           "last_trade": "2026-12-01 20:58:29+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.860288+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.351919+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12490,7 +13426,7 @@
           "break_even": 15.64,
           "symbol": "SOFI261218C00015500",
           "last_trade": "2026-12-01 20:52:34+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.776131+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.241155+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12511,7 +13447,7 @@
           "break_even": 16.12,
           "symbol": "SOFI261224C00016000",
           "last_trade": "2026-12-01 20:55:43+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.860369+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.351986+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12532,7 +13468,7 @@
           "break_even": 14.97,
           "symbol": "SOFI261224C00014500",
           "last_trade": "2026-12-01 20:52:42+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.860240+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.351876+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12553,7 +13489,7 @@
           "break_even": 11.89,
           "symbol": "SOFI261218P00012000",
           "last_trade": "2026-12-01 20:56:18+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.777271+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.242140+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12574,7 +13510,7 @@
           "break_even": 15.69,
           "symbol": "SOFI261224C00015500",
           "last_trade": "2026-12-01 20:56:09+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.860330+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.351953+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12595,7 +13531,7 @@
           "break_even": 16.08,
           "symbol": "SOFI261218C00016000",
           "last_trade": "2026-12-01 20:36:10+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.776171+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.241188+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12616,7 +13552,7 @@
           "break_even": 12.27,
           "symbol": "SOFI261224P00012500",
           "last_trade": "2026-12-01 20:37:53+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.861130+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.352636+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -12840,7 +13776,7 @@
           "break_even": 44.55,
           "symbol": "RKLB261218P00045000",
           "last_trade": "2026-12-01 20:58:49+00:00",
-          "retrieved_at": "2026-12-01T23:01:57.196548+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.950304+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -13082,7 +14018,7 @@
       "news": [],
       "events": [],
       "fundamentals": {
-        "marketCap": 375238208,
+        "marketCap": 373986400,
         "totalCash": 12081000,
         "totalDebt": 915579008,
         "revenueGrowth": -0.108,
@@ -13830,7 +14766,7 @@
           "break_even": 7.61,
           "symbol": "QBTS261218P00008000",
           "last_trade": "2026-12-01 20:52:22+00:00",
-          "retrieved_at": "2026-12-01T23:01:52.437565+00:00",
+          "retrieved_at": "2026-12-01T23:10:18.206472+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -14687,7 +15623,7 @@
           "break_even": 4.33,
           "symbol": "SMR261224C00004000",
           "last_trade": "2026-12-01 20:05:19+00:00",
-          "retrieved_at": "2026-12-01T23:01:55.549833+00:00",
+          "retrieved_at": "2026-12-01T23:10:22.691121+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -14756,7 +15692,7 @@
           "break_even": 3.55,
           "symbol": "SMR261224P00004000",
           "last_trade": "2026-12-01 20:52:02+00:00",
-          "retrieved_at": "2026-12-01T23:01:55.550445+00:00",
+          "retrieved_at": "2026-12-01T23:10:22.691658+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -14989,7 +15925,7 @@
           "break_even": 2.77,
           "symbol": "NIO261218C00002500",
           "last_trade": "2026-12-01 20:50:06+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.055120+00:00",
+          "retrieved_at": "2026-12-01T23:10:23.352092+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -15111,7 +16047,7 @@
           "break_even": 4.47,
           "symbol": "BULL261224C00004000",
           "last_trade": "2026-12-01 16:11:01+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.676086+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.265887+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -15221,7 +16157,7 @@
           "break_even": 14.87,
           "symbol": "SOFI261218C00014500",
           "last_trade": "2026-12-01 20:59:34+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.776031+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.241076+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -15248,7 +16184,7 @@
           "break_even": 15.3,
           "symbol": "SOFI261224C00015000",
           "last_trade": "2026-12-01 20:58:29+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.860288+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.351919+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -15275,7 +16211,7 @@
           "break_even": 14.97,
           "symbol": "SOFI261224C00014500",
           "last_trade": "2026-12-01 20:52:42+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.860240+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.351876+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -15344,7 +16280,7 @@
           "break_even": 12.7,
           "symbol": "SOFI261218P00013000",
           "last_trade": "2026-12-01 20:42:41+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.777338+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.242196+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -15371,7 +16307,7 @@
           "break_even": 13.03,
           "symbol": "SOFI261218P00013500",
           "last_trade": "2026-12-01 20:58:37+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.777376+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.242228+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -15398,7 +16334,7 @@
           "break_even": 12.64,
           "symbol": "SOFI261224P00013000",
           "last_trade": "2026-12-01 20:56:45+00:00",
-          "retrieved_at": "2026-12-01T23:01:56.861172+00:00",
+          "retrieved_at": "2026-12-01T23:10:24.352671+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
