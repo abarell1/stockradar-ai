@@ -1,0 +1,310 @@
+{
+  "last_scan": "2026-12-01T20:02:14.675620+00:00",
+  "status": "partial",
+  "mode": "Automatic source monitoring",
+  "qualified_alerts": 0,
+  "sources": {
+    "SEC EDGAR": {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "last_success": null,
+      "cached": false
+    },
+    "FDA": {
+      "status": "success",
+      "count": 20,
+      "last_success": "2026-12-01T20:02:14.675620+00:00"
+    }
+  },
+  "results": {
+    "SEC EDGAR": [],
+    "FDA": [
+      {
+        "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+        "published": "Mon, 23 Nov 2026 13:25:08 EST",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years ",
+        "published": "Mon, 23 Nov 2026 10:55:37 EST",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease  ",
+        "published": "Wed, 18 Nov 2026 14:13:26 EST",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide",
+        "published": "Tue, 17 Nov 2026 15:32:16 EST",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
+        "published": "Tue, 17 Nov 2026 14:15:22 EST",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk  ",
+        "published": "Mon, 09 Nov 2026 17:15:46 EST",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma",
+        "published": "Thu, 05 Nov 2026 17:30:38 EST",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality ",
+        "published": "Mon, 02 Nov 2026 08:56:06 EST",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis",
+        "published": "Fri, 30 Oct 2026 16:32:08 EDT",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Launches New Program to Advance Neuroscience Medical Product Development ",
+        "published": "Thu, 22 Oct 2026 12:58:19 EDT",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Approves First-of-Its-Kind Chronic Hepatitis B Treatment ",
+        "published": "Tue, 20 Oct 2026 15:40:38 EDT",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Approves Once-Weekly Generic Hormone Therapy Patch for Women",
+        "published": "Tue, 20 Oct 2026 11:57:36 EDT",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Issues Final Guidance on Prescription Drug Apps and Software",
+        "published": "Tue, 20 Oct 2026 09:03:14 EDT",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Approves Immunotherapy That May Allow Certain Patients with Rectal Cancer to Avoid Chemotherapy, Radiation and Surgery",
+        "published": "Mon, 19 Oct 2026 12:19:38 EDT",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Launches the Rare Disease Framework Initiative to Develop a Holistic, Fit-For-Purpose Framework for Rare Disease Drug Development",
+        "published": "Wed, 14 Oct 2026 11:50:52 EDT",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-rare-disease-framework-initiative-develop-holistic-fit-purpose-framework-rare-disease",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Cancer\u202f ",
+        "published": "Wed, 14 Oct 2026 11:14:51 EDT",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-certain-people-bcg-unresponsive-bladder-cancer",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Seeks Public Input to Support Ibogaine Research",
+        "published": "Mon, 05 Oct 2026 09:02:06 EDT",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-seeks-public-input-support-ibogaine-research",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Approves First Heart Valve Designed to Grow with Children",
+        "published": "Thu, 01 Oct 2026 15:02:08 EDT",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-heart-valve-designed-grow-children",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Launches Nationwide Effort to Expand Scientific Expertise and Consumer Voices to Advisory Committees",
+        "published": "Wed, 30 Sep 2026 09:26:33 EDT",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-nationwide-effort-expand-scientific-expertise-and-consumer-voices-advisory-committees",
+        "source": "FDA",
+        "score": null
+      },
+      {
+        "title": "FDA Investigation Leads to Charges Against Two Indian Nationals Involved in Transnational Counterfeit Drug Distribution Scheme ",
+        "published": "Tue, 29 Sep 2026 17:01:07 EDT",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-investigation-leads-charges-against-two-indian-nationals-involved-transnational-counterfeit-drug",
+        "source": "FDA",
+        "score": null
+      }
+    ]
+  },
+  "filings": [],
+  "filing_count": 0,
+  "news": [
+    {
+      "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+      "published": "Mon, 23 Nov 2026 13:25:08 EST",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years ",
+      "published": "Mon, 23 Nov 2026 10:55:37 EST",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease  ",
+      "published": "Wed, 18 Nov 2026 14:13:26 EST",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide",
+      "published": "Tue, 17 Nov 2026 15:32:16 EST",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-global-reliance-disclosure-program-expand-patient-access-medicines-worldwide",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
+      "published": "Tue, 17 Nov 2026 14:15:22 EST",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk  ",
+      "published": "Mon, 09 Nov 2026 17:15:46 EST",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma",
+      "published": "Thu, 05 Nov 2026 17:30:38 EST",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality ",
+      "published": "Mon, 02 Nov 2026 08:56:06 EST",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis",
+      "published": "Fri, 30 Oct 2026 16:32:08 EDT",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Launches New Program to Advance Neuroscience Medical Product Development ",
+      "published": "Thu, 22 Oct 2026 12:58:19 EDT",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-new-program-advance-neuroscience-medical-product-development",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Approves First-of-Its-Kind Chronic Hepatitis B Treatment ",
+      "published": "Tue, 20 Oct 2026 15:40:38 EDT",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Approves Once-Weekly Generic Hormone Therapy Patch for Women",
+      "published": "Tue, 20 Oct 2026 11:57:36 EDT",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Issues Final Guidance on Prescription Drug Apps and Software",
+      "published": "Tue, 20 Oct 2026 09:03:14 EDT",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-issues-final-guidance-prescription-drug-apps-and-software",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Approves Immunotherapy That May Allow Certain Patients with Rectal Cancer to Avoid Chemotherapy, Radiation and Surgery",
+      "published": "Mon, 19 Oct 2026 12:19:38 EDT",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-immunotherapy-may-allow-certain-patients-rectal-cancer-avoid-chemotherapy-radiation-and",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Launches the Rare Disease Framework Initiative to Develop a Holistic, Fit-For-Purpose Framework for Rare Disease Drug Development",
+      "published": "Wed, 14 Oct 2026 11:50:52 EDT",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-rare-disease-framework-initiative-develop-holistic-fit-purpose-framework-rare-disease",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Cancer\u202f ",
+      "published": "Wed, 14 Oct 2026 11:14:51 EDT",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-certain-people-bcg-unresponsive-bladder-cancer",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Seeks Public Input to Support Ibogaine Research",
+      "published": "Mon, 05 Oct 2026 09:02:06 EDT",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-seeks-public-input-support-ibogaine-research",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Approves First Heart Valve Designed to Grow with Children",
+      "published": "Thu, 01 Oct 2026 15:02:08 EDT",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-heart-valve-designed-grow-children",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Launches Nationwide Effort to Expand Scientific Expertise and Consumer Voices to Advisory Committees",
+      "published": "Wed, 30 Sep 2026 09:26:33 EDT",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-launches-nationwide-effort-expand-scientific-expertise-and-consumer-voices-advisory-committees",
+      "source": "FDA",
+      "score": null
+    },
+    {
+      "title": "FDA Investigation Leads to Charges Against Two Indian Nationals Involved in Transnational Counterfeit Drug Distribution Scheme ",
+      "published": "Tue, 29 Sep 2026 17:01:07 EDT",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-investigation-leads-charges-against-two-indian-nationals-involved-transnational-counterfeit-drug",
+      "source": "FDA",
+      "score": null
+    }
+  ],
+  "live_prices": false,
+  "options_available": false
+}
