@@ -74,8 +74,8 @@ if __name__=='__main__':
     except (OSError,ValueError): evidence={}
     from intelligence import collect_all
     data['discovery']=collect_all(quotes,results,sources,datetime.now(timezone.utc))
-    data['version']='1.4'; data['signals']=[a for q in quotes for a in assess(q,evidence,datetime.now(timezone.utc))]; data['qualified_alerts']=sum(a['qualified'] for a in data['signals']); data['options_available']=any(a['contracts'] for a in data['signals']); data['mode']='Automated discovery; qualification requires verified evidence'
+    data['version']='1.5'; data['signals']=[a for q in quotes for a in assess(q,evidence,datetime.now(timezone.utc))]; data['qualified_alerts']=sum(a['qualified'] for a in data['signals']); data['options_available']=any(a['contracts'] for a in data['signals']); data['mode']='Automated discovery; qualification requires verified evidence'
     for a in data['signals']:
-        from signals import provisional
-        provisional(a,data['discovery'].get(a['ticker'],{}))
+        from decision import enrich
+        enrich(next(q for q in quotes if q['ticker']==a['ticker']),data['discovery'].get(a['ticker'],{}),a,datetime.now(timezone.utc))
     path.parent.mkdir(exist_ok=True);path.write_text(json.dumps(data,indent=2,allow_nan=False));print('Quote successes:',count,'of',len(quotes),'|',status)

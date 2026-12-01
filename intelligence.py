@@ -13,8 +13,9 @@ def discover(t, headlines, now):
             dt=parsedate_to_datetime(h['published']); age=(now-dt).total_seconds()
             if not 0<=age<=72*3600: continue
         except (ValueError,TypeError,KeyError): continue
-        title=h['title']; pos=bool(re.search(r'\b(approval|approved|raises guidance|beats estimates|wins contract|buyback)\b',title,re.I)); neg=bool(re.search(r'\b(rejection|rejected|cuts guidance|misses estimates|offering|bankruptcy)\b',title,re.I))
-        result['news'].append(dict(h,direction='CALL' if pos and not neg else 'PUT' if neg and not pos else 'neutral',reason='Headline keyword match only; verify original announcement'))
+        from decision import classify
+        item=classify(t,h)
+        if item:result['news'].append(item)
     try:
         cal=obj.calendar
         for d in (cal or {}).get('Earnings Date',[]):
@@ -39,7 +40,7 @@ def discover(t, headlines, now):
                         if not all(map(math.isfinite,(b,a,k,oi,v,iv))) or not (0<b<=a<=.5 and (a-b)/((a+b)/2)<=.15 and oi>=100 and v>=20 and iv>0 and k>0 and r.get('contractSize')=='REGULAR' and r.get('currency')=='USD'):continue
                         result['contracts'].append(dict(type=direction,expiry=exp,strike=k,bid=b,ask=a,oi=int(oi),volume=int(v),iv=iv,cost=round(a*100,2),break_even=round(k+a if direction=='CALL' else k-a,2),symbol=str(r['contractSymbol']),last_trade=str(r.get('lastTradeDate')),retrieved_at=datetime.now(timezone.utc).isoformat(),quote_time=None,delta=None,theta=None,verified=False,source_url=f'https://finance.yahoo.com/quote/{t}/options/',reason='Bid/ask timestamp and Greeks unavailable; research only'))
                     except (ValueError,TypeError,KeyError,ZeroDivisionError):continue
-        result['contracts']=sorted(result['contracts'],key=lambda c:(c['ask']-c['bid'])/((c['ask']+c['bid'])/2))[:12]
+        result['contracts']=sorted(result['contracts'],key=lambda c:(c['ask']-c['bid'])/((c['ask']+c['bid'])/2))[:60]
         result['expiries_checked']=expiries
     except Exception as e:result['errors']['options']=str(e)
     return result
