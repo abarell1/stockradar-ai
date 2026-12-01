@@ -1,26 +1,67 @@
+
 name: StockRadar AI Scanner
+
 on:
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
+
 permissions:
   contents: write
+
 concurrency:
   group: stockradar-scan
   cancel-in-progress: false
+
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - name: Install intelligence dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install yfinance
+          python -c "import yfinance; print('yfinance installed:', yfinance.__version__)"
+
       - name: Scan watchlist
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
-        run: python scan.py
+        run: python -u scan.py
+
+      - name: Intelligence diagnostics
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          data = json.loads(Path("data/market.json").read_text())
+          discovery = data.get("discovery", {})
+
+          print("Scanner version:", data.get("version"))
+          print("Intelligence records:", len(discovery))
+
+          for ticker, result in discovery.items():
+              print(
+                  ticker,
+                  "| News:", len(result.get("news", [])),
+                  "| Events:", len(result.get("events", [])),
+                  "| Fundamentals:", len(result.get("fundamentals", {})),
+                  "| Contracts:", len(result.get("contracts", [])),
+                  "| Expiries:", result.get("expiries_checked", []),
+                  "| Errors:", result.get("errors", {})
+              )
+
+          print("Qualified alerts:", data.get("qualified_alerts", 0))
+          PY
+
       - name: Save scan results
         run: |
           git config user.name 'StockRadar Bot'
