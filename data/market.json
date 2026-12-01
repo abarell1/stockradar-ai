@@ -1,11 +1,11 @@
 {
-  "last_scan": "2026-12-01T20:26:34.396196+00:00",
+  "last_scan": "2026-12-01T20:28:49.640781+00:00",
   "status": "partial",
   "sources": {
     "FDA": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "SEC EDGAR": {
       "status": "unavailable",
@@ -16,127 +16,127 @@
     "News NVDA": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News AMD": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News SMCI": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News INTC": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News INFQ": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News SOUN": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News BBAI": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News QBTS": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News RGTI": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News IONQ": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News CAPR": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News FLGT": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News VERU": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News MDWD": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News CHPT": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News PLUG": {
       "status": "success",
       "count": 16,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News HUT": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News SMR": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News OKLO": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News VSNT": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News NIO": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News BULL": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News SOFI": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "News RKLB": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     },
     "Market quotes": {
       "status": "success",
       "count": 24,
-      "last_success": "2026-12-01T20:26:34.396196+00:00"
+      "last_success": "2026-12-01T20:28:49.640781+00:00"
     }
   },
   "results": {
@@ -761,6 +761,15 @@
         "verification": "Headline only; verify publisher"
       },
       {
+        "title": "Dan Ives Calls Nvidia\u2019s China and Asia Exposure a \u201cContainable 15% to 20%\u201d of Revenue. Huang Faces Congress Next Week",
+        "published": "Sat, 28 Nov 2026 11:46:08 +0000",
+        "url": "https://www.tikr.com/blog/dan-ives-calls-nvidias-china-and-asia-exposure-a-containable-15-to-20-of-revenue-huang-faces-congress-next-week?ref=yahoofinance&tlnk=yf-261128-43p6xw35&.tsrc=rss",
+        "source": "News SMCI",
+        "feed": "News SMCI",
+        "ticker": "SMCI",
+        "verification": "Headline only; verify publisher"
+      },
+      {
         "title": "Agentforce and Data 360 Likely to Drive Salesforce's Q3 Revenues",
         "published": "Tue, 01 Dec 2026 12:53:00 +0000",
         "url": "https://finance.yahoo.com/technology/ai/articles/agentforce-data-360-likely-drive-125300300.html?.tsrc=rss",
@@ -773,15 +782,6 @@
         "title": "Which stocks carry the highest fair value upside into year end?",
         "published": "Tue, 01 Dec 2026 12:44:17 +0000",
         "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-carry-highest-fair-value-124417377.html?.tsrc=rss",
-        "source": "News SMCI",
-        "feed": "News SMCI",
-        "ticker": "SMCI",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Trump Rules Out Blackwell Chips for China Days Before Huang Testifies. Here\u2019s What Nvidia Still Has at Stake",
-        "published": "Tue, 01 Dec 2026 04:52:09 +0000",
-        "url": "https://www.tikr.com/blog/trump-rules-out-blackwell-chips-for-china-days-before-huang-testifies-heres-what-nvidia-still-has-at-stake?ref=yahoofinance&tlnk=yf-261201-w9f46q32&.tsrc=rss",
         "source": "News SMCI",
         "feed": "News SMCI",
         "ticker": "SMCI",
@@ -2509,9 +2509,9 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Veru Teams Up With Novo Nordisk for Obesity Combination Therapy Trial (VERU)",
-        "published": "Thu, 04 Jun 2026 14:22:56 +0000",
-        "url": "https://investorshub.advfn.com/market-news/article/29805/veru-teams-up-with-novo-nordisk-for-obesity-combination-therapy-trial-veru?.tsrc=rss",
+        "title": "Veru And 2 Other Intriguing Penny Stocks To Watch",
+        "published": "Fri, 05 Jun 2026 12:05:14 +0000",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/veru-2-other-intriguing-penny-120514049.html?.tsrc=rss",
         "source": "News VERU",
         "feed": "News VERU",
         "ticker": "VERU",
@@ -2527,9 +2527,18 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Veru And 2 Other Intriguing Penny Stocks To Watch",
-        "published": "Fri, 05 Jun 2026 12:05:14 +0000",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/veru-2-other-intriguing-penny-120514049.html?.tsrc=rss",
+        "title": "Veru Teams Up With Novo Nordisk for Obesity Combination Therapy Trial (VERU)",
+        "published": "Thu, 04 Jun 2026 14:22:56 +0000",
+        "url": "https://investorshub.advfn.com/market-news/article/29805/veru-teams-up-with-novo-nordisk-for-obesity-combination-therapy-trial-veru?.tsrc=rss",
+        "source": "News VERU",
+        "feed": "News VERU",
+        "ticker": "VERU",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "Earnings call transcript: Veru Inc Q2 2026 shows improved financials",
+        "published": "Mon, 01 Jun 2026 04:08:39 +0000",
+        "url": "https://stocktwits.com/news-articles/business/others/earnings-call-transcript-veru-inc-q2-2026-shows-improved-financials/cZ0ghW4ReuF?.tsrc=rss",
         "source": "News VERU",
         "feed": "News VERU",
         "ticker": "VERU",
@@ -2539,15 +2548,6 @@
         "title": "Novo Nordisk Tests Wegovy Combinations In Older Adults With Veru Trial",
         "published": "Fri, 05 Jun 2026 06:09:13 +0000",
         "url": "https://finance.yahoo.com/sectors/healthcare/articles/novo-nordisk-tests-wegovy-combinations-060913576.html?.tsrc=rss",
-        "source": "News VERU",
-        "feed": "News VERU",
-        "ticker": "VERU",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Earnings call transcript: Veru Inc Q2 2026 shows improved financials",
-        "published": "Mon, 01 Jun 2026 04:11:24 +0000",
-        "url": "https://stocktwits.com/news-articles/business/others/earnings-call-transcript-veru-inc-q2-2026-shows-improved-financials/cZ0gh0sReu8?.tsrc=rss",
         "source": "News VERU",
         "feed": "News VERU",
         "ticker": "VERU",
@@ -4542,11 +4542,11 @@
   "quotes": [
     {
       "ticker": "NVDA",
-      "price": 157.265,
-      "quote_time": "2026-12-01T20:26:35+00:00",
-      "change_pct": 3.090787842621312,
+      "price": 157.155,
+      "quote_time": "2026-12-01T20:28:51+00:00",
+      "change_pct": 3.018680338328017,
       "previous_close": 152.5500030517578,
-      "volume": 183316055,
+      "volume": 183859675,
       "indicators": {
         "rsi": 39.32159116095744,
         "macd": -15.570305095420053,
@@ -4574,11 +4574,11 @@
     },
     {
       "ticker": "AMD",
-      "price": 465.975,
-      "quote_time": "2026-12-01T20:26:34+00:00",
-      "change_pct": 8.92865522691466,
+      "price": 465.62,
+      "quote_time": "2026-12-01T20:28:50+00:00",
+      "change_pct": 8.84566864478995,
       "previous_close": 427.7799987792969,
-      "volume": 23083198,
+      "volume": 23181171,
       "indicators": {
         "rsi": 41.34356263750815,
         "macd": -30.16540887718719,
@@ -4606,11 +4606,11 @@
     },
     {
       "ticker": "SMCI",
-      "price": 25.57,
-      "quote_time": "2026-12-01T20:26:33+00:00",
-      "change_pct": 7.5273307891859265,
+      "price": 25.53,
+      "quote_time": "2026-12-01T20:28:49+00:00",
+      "change_pct": 7.3591222154054226,
       "previous_close": 23.780000686645508,
-      "volume": 23708065,
+      "volume": 23797594,
       "indicators": {
         "rsi": 38.206744054789645,
         "macd": -2.883379240294836,
@@ -4638,11 +4638,11 @@
     },
     {
       "ticker": "INTC",
-      "price": 62.815,
-      "quote_time": "2026-12-01T20:26:31+00:00",
-      "change_pct": 6.106417551473431,
+      "price": 62.735,
+      "quote_time": "2026-12-01T20:28:50+00:00",
+      "change_pct": 5.9712824180798485,
       "previous_close": 59.20000076293945,
-      "volume": 75514151,
+      "volume": 75817906,
       "indicators": {
         "rsi": 42.15796249548475,
         "macd": -7.469076558533317,
@@ -4670,11 +4670,11 @@
     },
     {
       "ticker": "INFQ",
-      "price": 8.07,
-      "quote_time": "2026-12-01T20:26:28+00:00",
-      "change_pct": 10.851645156922984,
+      "price": 8.065,
+      "quote_time": "2026-12-01T20:28:40+00:00",
+      "change_pct": 10.782963840221038,
       "previous_close": 7.28000020980835,
-      "volume": 11798837,
+      "volume": 11826787,
       "indicators": {
         "rsi": 41.95972522961279,
         "macd": -0.8251528722546375,
@@ -4702,11 +4702,11 @@
     },
     {
       "ticker": "SOUN",
-      "price": 3.06,
-      "quote_time": "2026-12-01T20:26:30+00:00",
-      "change_pct": 8.127211395565915,
+      "price": 3.051,
+      "quote_time": "2026-12-01T20:28:49+00:00",
+      "change_pct": 7.809190185578974,
       "previous_close": 2.8299999237060547,
-      "volume": 16350386,
+      "volume": 16460892,
       "indicators": {
         "rsi": 29.627140539474283,
         "macd": -0.5377405461522193,
@@ -4734,11 +4734,11 @@
     },
     {
       "ticker": "BBAI",
-      "price": 2.054,
-      "quote_time": "2026-12-01T20:26:34+00:00",
-      "change_pct": 7.539268895031581,
+      "price": 2.053,
+      "quote_time": "2026-12-01T20:28:50+00:00",
+      "change_pct": 7.486912873174223,
       "previous_close": 1.909999966621399,
-      "volume": 24550539,
+      "volume": 24830424,
       "indicators": {
         "rsi": 45.911622837692136,
         "macd": -0.1954156213117968,
@@ -4766,11 +4766,11 @@
     },
     {
       "ticker": "QBTS",
-      "price": 8.877,
-      "quote_time": "2026-12-01T20:26:35+00:00",
-      "change_pct": 9.322661639283968,
+      "price": 8.86,
+      "quote_time": "2026-12-01T20:28:46+00:00",
+      "change_pct": 9.113302030421977,
       "previous_close": 8.119999885559082,
-      "volume": 15064229,
+      "volume": 15153588,
       "indicators": {
         "rsi": 40.64168906447588,
         "macd": -1.3783458563797168,
@@ -4798,11 +4798,11 @@
     },
     {
       "ticker": "RGTI",
-      "price": 9.88,
-      "quote_time": "2026-12-01T20:26:34+00:00",
-      "change_pct": 10.886646118962906,
+      "price": 9.875,
+      "quote_time": "2026-12-01T20:28:49+00:00",
+      "change_pct": 10.830529395218491,
       "previous_close": 8.90999984741211,
-      "volume": 15512710,
+      "volume": 15626284,
       "indicators": {
         "rsi": 42.86704122201524,
         "macd": -1.1687048855909694,
@@ -4830,11 +4830,11 @@
     },
     {
       "ticker": "IONQ",
-      "price": 28.13,
-      "quote_time": "2026-12-01T20:26:35+00:00",
-      "change_pct": 7.1210957913909745,
+      "price": 28.05,
+      "quote_time": "2026-12-01T20:28:49+00:00",
+      "change_pct": 6.816449944845959,
       "previous_close": 26.260000228881836,
-      "volume": 17702689,
+      "volume": 17756376,
       "indicators": {
         "rsi": 45.26459573197842,
         "macd": -2.6552089183580883,
@@ -4862,11 +4862,11 @@
     },
     {
       "ticker": "CAPR",
-      "price": 1.925,
-      "quote_time": "2026-12-01T20:26:34+00:00",
-      "change_pct": -4.702969397204648,
+      "price": 1.93,
+      "quote_time": "2026-12-01T20:28:45+00:00",
+      "change_pct": -4.455444642392193,
       "previous_close": 2.0199999809265137,
-      "volume": 4527202,
+      "volume": 4542652,
       "indicators": {
         "rsi": 27.75248442967431,
         "macd": -1.4625887570328686,
@@ -4894,11 +4894,11 @@
     },
     {
       "ticker": "FLGT",
-      "price": 24.33,
-      "quote_time": "2026-12-01T20:24:23+00:00",
-      "change_pct": -2.406740063501789,
+      "price": 24.32,
+      "quote_time": "2026-12-01T20:28:30+00:00",
+      "change_pct": -2.446852377491293,
       "previous_close": 24.93000030517578,
-      "volume": 277673,
+      "volume": 287833,
       "indicators": {
         "rsi": 59.12426261235842,
         "macd": 0.7642633839776352,
@@ -4930,7 +4930,7 @@
       "quote_time": "2026-12-01T20:12:20+00:00",
       "change_pct": 1.4150998141684523,
       "previous_close": 2.119999885559082,
-      "volume": 60705,
+      "volume": 60719,
       "indicators": {
         "rsi": 47.377738410724135,
         "macd": -0.04886202436085707,
@@ -4958,11 +4958,11 @@
     },
     {
       "ticker": "MDWD",
-      "price": 13.79,
-      "quote_time": "2026-12-01T20:25:28+00:00",
-      "change_pct": -0.0724651492510664,
+      "price": 13.818,
+      "quote_time": "2026-12-01T20:27:37+00:00",
+      "change_pct": 0.13043339866922743,
       "previous_close": 13.800000190734863,
-      "volume": 107231,
+      "volume": 107370,
       "indicators": {
         "rsi": 53.16159413608573,
         "macd": 0.18189222690426732,
@@ -4990,11 +4990,11 @@
     },
     {
       "ticker": "CHPT",
-      "price": 9.56,
-      "quote_time": "2026-12-01T20:26:35+00:00",
-      "change_pct": 6.222222222222218,
+      "price": 9.55,
+      "quote_time": "2026-12-01T20:27:30+00:00",
+      "change_pct": 6.111111111111112,
       "previous_close": 9.0,
-      "volume": 708082,
+      "volume": 714785,
       "indicators": {
         "rsi": 44.17087084688635,
         "macd": -0.1382901320138732,
@@ -5023,10 +5023,10 @@
     {
       "ticker": "PLUG",
       "price": 1.16,
-      "quote_time": "2026-12-01T20:26:35+00:00",
+      "quote_time": "2026-12-01T20:28:52+00:00",
       "change_pct": 6.422015089708255,
       "previous_close": 1.090000033378601,
-      "volume": 64042341,
+      "volume": 65651018,
       "indicators": {
         "rsi": 40.77086132818248,
         "macd": -0.12853223788538815,
@@ -5054,11 +5054,11 @@
     },
     {
       "ticker": "HUT",
-      "price": 65.539,
-      "quote_time": "2026-12-01T20:26:32+00:00",
-      "change_pct": 16.307012909856567,
+      "price": 65.49,
+      "quote_time": "2026-12-01T20:28:51+00:00",
+      "change_pct": 16.22005638576276,
       "previous_close": 56.349998474121094,
-      "volume": 6713262,
+      "volume": 6743836,
       "indicators": {
         "rsi": 47.81170786569284,
         "macd": -4.705346392182179,
@@ -5086,11 +5086,11 @@
     },
     {
       "ticker": "SMR",
-      "price": 3.88,
-      "quote_time": "2026-12-01T20:26:35+00:00",
-      "change_pct": 4.301074466645782,
+      "price": 3.87,
+      "quote_time": "2026-12-01T20:28:50+00:00",
+      "change_pct": 4.032257264412165,
       "previous_close": 3.7200000286102295,
-      "volume": 26462218,
+      "volume": 26573830,
       "indicators": {
         "rsi": 35.531021413259595,
         "macd": -0.71977774988361,
@@ -5118,11 +5118,11 @@
     },
     {
       "ticker": "OKLO",
-      "price": 23.32,
-      "quote_time": "2026-12-01T20:26:34+00:00",
-      "change_pct": 7.76340414850103,
+      "price": 23.265,
+      "quote_time": "2026-12-01T20:28:52+00:00",
+      "change_pct": 7.5092451764526835,
       "previous_close": 21.639999389648438,
-      "volume": 6212133,
+      "volume": 6258066,
       "indicators": {
         "rsi": 42.3482549913757,
         "macd": -2.2302267091896155,
@@ -5151,10 +5151,10 @@
     {
       "ticker": "VSNT",
       "price": 36.475,
-      "quote_time": "2026-12-01T20:26:35+00:00",
+      "quote_time": "2026-12-01T20:28:44+00:00",
       "change_pct": 1.8001622550470442,
       "previous_close": 35.83000183105469,
-      "volume": 1343760,
+      "volume": 1351610,
       "indicators": {
         "rsi": 59.07530771082439,
         "macd": 0.6657123660191502,
@@ -5182,11 +5182,11 @@
     },
     {
       "ticker": "NIO",
-      "price": 2.665,
-      "quote_time": "2026-12-01T20:26:34+00:00",
-      "change_pct": -7.785470475324951,
+      "price": 2.655,
+      "quote_time": "2026-12-01T20:28:52+00:00",
+      "change_pct": -8.131491224010423,
       "previous_close": 2.890000104904175,
-      "volume": 86253815,
+      "volume": 86421408,
       "indicators": {
         "rsi": 45.53288418758012,
         "macd": -0.17653801945080527,
@@ -5214,11 +5214,11 @@
     },
     {
       "ticker": "BULL",
-      "price": 4.293,
-      "quote_time": "2026-12-01T20:26:34+00:00",
-      "change_pct": 4.452551351357625,
+      "price": 4.275,
+      "quote_time": "2026-12-01T20:28:48+00:00",
+      "change_pct": 4.014595161205192,
       "previous_close": 4.110000133514404,
-      "volume": 11886558,
+      "volume": 11974462,
       "indicators": {
         "rsi": 30.80261544880588,
         "macd": -0.4843092148669115,
@@ -5246,11 +5246,11 @@
     },
     {
       "ticker": "SOFI",
-      "price": 13.885,
-      "quote_time": "2026-12-01T20:26:36+00:00",
-      "change_pct": 3.0044545364760644,
+      "price": 13.871,
+      "quote_time": "2026-12-01T20:28:52+00:00",
+      "change_pct": 2.9005969661836106,
       "previous_close": 13.479999542236328,
-      "volume": 37175638,
+      "volume": 37477138,
       "indicators": {
         "rsi": 39.13889504174985,
         "macd": -0.7838383238772568,
@@ -5278,11 +5278,11 @@
     },
     {
       "ticker": "RKLB",
-      "price": 58.465,
-      "quote_time": "2026-12-01T20:26:35+00:00",
-      "change_pct": 7.729868263961315,
+      "price": 58.34,
+      "quote_time": "2026-12-01T20:28:50+00:00",
+      "change_pct": 7.499538433584241,
       "previous_close": 54.27000045776367,
-      "volume": 10402435,
+      "volume": 10459388,
       "indicators": {
         "rsi": 49.40459716881885,
         "macd": -2.516360977657108,
