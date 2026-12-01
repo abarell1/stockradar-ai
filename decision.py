@@ -27,6 +27,9 @@ def enrich(q,d,a,now):
             if days<=0:continue
             move=(c['break_even']/p-1)*100*(1 if bull else -1); otm=max(0,(c['strike']/p-1)*(1 if bull else -1)); spread=(c['ask']-c['bid'])/((c['ask']+c['bid'])/2)
             if otm>.12 or move>15:continue
+            # Reject gross intrinsic-value inconsistencies; adjusted deliverables still require independent verification.
+            intrinsic=max(0,(p-c['strike'])*(1 if bull else -1))
+            if c['ask']+max(.05,.02*p)<intrinsic:continue
             # Black-Scholes approximation, zero dividend, assumed 4% rate; not observed Greeks.
             s=p;k=c['strike'];v=c['iv'];T=days/365;r=.04;d1=(math.log(s/k)+(r+v*v/2)*T)/(v*math.sqrt(T));d2=d1-v*math.sqrt(T);N=lambda x:(1+math.erf(x/math.sqrt(2)))/2;pdf=math.exp(-d1*d1/2)/math.sqrt(2*math.pi);delta=N(d1) if bull else N(d1)-1;theta=(-s*pdf*v/(2*math.sqrt(T))+(-r*k*math.exp(-r*T)*N(d2) if bull else r*k*math.exp(-r*T)*N(-d2)))/365
             if abs(delta)<.20:continue
