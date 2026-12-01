@@ -18,11 +18,11 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install free data client
-        run: python -m pip install yfinance==1.8.0
+        run: python -m pip install yfinance==1.8.0 exchange-calendars
       - name: Scan watchlist
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
-        run: python scan.py
+        run: python -u scan.py
       - name: Save scan results
         run: |
           git config user.name 'StockRadar Bot'
