@@ -1,11 +1,11 @@
 {
-  "last_scan": "2026-12-01T21:52:13.528468+00:00",
+  "last_scan": "2026-12-01T22:01:02.152194+00:00",
   "status": "partial",
   "sources": {
     "FDA": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "SEC EDGAR": {
       "status": "unavailable",
@@ -16,127 +16,127 @@
     "News NVDA": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News AMD": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News SMCI": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News INTC": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News INFQ": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News SOUN": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News BBAI": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News QBTS": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News RGTI": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News IONQ": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News CAPR": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News FLGT": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News VERU": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News MDWD": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News CHPT": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News PLUG": {
       "status": "success",
-      "count": 17,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "count": 16,
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News HUT": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News SMR": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News OKLO": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News VSNT": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News NIO": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News BULL": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News SOFI": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "News RKLB": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     },
     "Market quotes": {
       "status": "success",
       "count": 24,
-      "last_success": "2026-12-01T21:52:13.528468+00:00"
+      "last_success": "2026-12-01T22:01:02.152194+00:00"
     }
   },
   "results": {
@@ -334,6 +334,42 @@
         "verification": "Headline only; verify publisher"
       },
       {
+        "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+        "published": "Tue, 01 Dec 2026 21:53:48 +0000",
+        "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+        "source": "News NVDA",
+        "feed": "News NVDA",
+        "ticker": "NVDA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "Vestis Corporation Q4 2026 Earnings Call Summary",
+        "published": "Tue, 01 Dec 2026 21:49:52 +0000",
+        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-vestis-corporation-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+        "source": "News NVDA",
+        "feed": "News NVDA",
+        "ticker": "NVDA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "Amber International Holding Ltd Q3 2026 Earnings Call Summary",
+        "published": "Tue, 01 Dec 2026 21:49:50 +0000",
+        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-amber-international-holding-ltd-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+        "source": "News NVDA",
+        "feed": "News NVDA",
+        "ticker": "NVDA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "Citi Trends, Inc. Q3 2026 Earnings Call Summary",
+        "published": "Tue, 01 Dec 2026 21:49:16 +0000",
+        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-citi-trends-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+        "source": "News NVDA",
+        "feed": "News NVDA",
+        "ticker": "NVDA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
         "title": "Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company",
         "published": "Tue, 01 Dec 2026 21:28:06 +0000",
         "url": "https://www.ibtimes.com/stocks-rise-ai-trade-nvidia-us-stake-report-3810381?.tsrc=rss",
@@ -361,54 +397,18 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Jensen Huang's Reinstatement Is 'Absurd,' Nvidia's Assurances Can't Be Trusted, GOP Senator Says",
-        "published": "Tue, 01 Dec 2026 21:00:09 +0000",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63772962/cramer-nvidia-export-controls-huang?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "News NVDA",
-        "feed": "News NVDA",
-        "ticker": "NVDA",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Huang Says He Didn't Give Sensitive Info To Alleged Chinese Spy",
-        "published": "Tue, 01 Dec 2026 20:51:59 +0000",
-        "url": "https://finance.yahoo.com/video/huang-says-didnt-sensitive-alleged-205159637.html?.tsrc=rss",
-        "source": "News NVDA",
-        "feed": "News NVDA",
-        "ticker": "NVDA",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Jensen Huang Just Met With Lawmakers Behind Closed Doors. Should You Buy Nvidia Stock Before Dec. 3?",
-        "published": "Tue, 01 Dec 2026 20:50:02 +0000",
-        "url": "https://www.fool.com/investing/2026/12/01/jensen-huang-just-met-with-lawmakers-behind-closed-doors-should-you-buy-nvidia-stock-before-dec-3/?.tsrc=rss",
-        "source": "News NVDA",
-        "feed": "News NVDA",
-        "ticker": "NVDA",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off",
-        "published": "Tue, 01 Dec 2026 20:49:18 +0000",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-names-top-chip-stocks-204918254.html?.tsrc=rss",
-        "source": "News NVDA",
-        "feed": "News NVDA",
-        "ticker": "NVDA",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "/C O R R E C T I O N - Highway 9 Networks/",
-        "published": "Tue, 01 Dec 2026 20:48:00 +0000",
-        "url": "https://finance.yahoo.com/technology/ai/articles/highway-9-networks-unveils-intelligent-140000873.html?.tsrc=rss",
-        "source": "News NVDA",
-        "feed": "News NVDA",
-        "ticker": "NVDA",
-        "verification": "Headline only; verify publisher"
-      },
-      {
         "title": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf'",
         "published": "Tue, 01 Dec 2026 21:46:32 +0000",
         "url": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-on-ai-chips-we-cant-keep-them-on-the-shelf-214632582.html?.tsrc=rss",
+        "source": "News NVDA",
+        "feed": "News NVDA",
+        "ticker": "NVDA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "Exclusive: Itron's CEO Says Margin Work Is Done and Growth Is Next",
+        "published": "Tue, 01 Dec 2026 21:39:38 +0000",
+        "url": "https://www.fool.com/investing/2026/12/01/exclusive-itron-s-ceo-says-margin-work-is-done-and-growth-is-next/?.tsrc=rss",
         "source": "News NVDA",
         "feed": "News NVDA",
         "ticker": "NVDA",
@@ -451,9 +451,18 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Why ChronoScale Stock Skyrocketed Today",
-        "published": "Tue, 01 Dec 2026 20:48:49 +0000",
-        "url": "https://www.fool.com/investing/2026/12/01/why-chronoscale-stock-skyrocketed-today/?.tsrc=rss",
+        "title": "AMD\u2019s AI Growth Could Outrun Wall Street\u2019s Forecasts",
+        "published": "Tue, 01 Dec 2026 21:46:00 +0000",
+        "url": "https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html?.tsrc=rss",
+        "source": "News NVDA",
+        "feed": "News NVDA",
+        "ticker": "NVDA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "It\u2019s Official: The S&P 500 Just Had Its Worst November Since 2008",
+        "published": "Tue, 01 Dec 2026 21:42:04 +0000",
+        "url": "https://247wallst.com/investing/2026/12/01/its-official-the-sp-500-just-had-its-worst-november-since-2008/?.tsrc=rss",
         "source": "News NVDA",
         "feed": "News NVDA",
         "ticker": "NVDA",
@@ -476,18 +485,18 @@
         "feed": "News NVDA",
         "ticker": "NVDA",
         "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "It\u2019s Official: The S&P 500 Just Had Its Worst November Since 2008",
-        "published": "Tue, 01 Dec 2026 21:42:04 +0000",
-        "url": "https://247wallst.com/investing/2026/12/01/its-official-the-sp-500-just-had-its-worst-november-since-2008/?.tsrc=rss",
-        "source": "News NVDA",
-        "feed": "News NVDA",
-        "ticker": "NVDA",
-        "verification": "Headline only; verify publisher"
       }
     ],
     "News AMD": [
+      {
+        "title": "AMD\u2019s AI Growth Could Outrun Wall Street\u2019s Forecasts",
+        "published": "Tue, 01 Dec 2026 21:46:00 +0000",
+        "url": "https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html?.tsrc=rss",
+        "source": "News AMD",
+        "feed": "News AMD",
+        "ticker": "AMD",
+        "verification": "Headline only; verify publisher"
+      },
       {
         "title": "Will AI Networking Wins Change Nokia's (HLSE:NOKIA) Narrative",
         "published": "Tue, 01 Dec 2026 21:16:00 +0000",
@@ -609,15 +618,6 @@
         "title": "Jensen Huang Testifies Before Congress With NVIDIA Down 31% in a Month. What\u2019s at Stake for Shareholders",
         "published": "Tue, 01 Dec 2026 18:33:26 +0000",
         "url": "https://247wallst.com/investing/2026/12/01/jensen-huang-testifies-before-congress-with-nvidia-down-31-in-a-month-whats-at-stake-for-shareholders/?.tsrc=rss",
-        "source": "News AMD",
-        "feed": "News AMD",
-        "ticker": "AMD",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Broadcom Soars 6% on Google Chip Win Call as Bernstein\u2019s Rasgon Says \u201cBroadcom Is Cheap\u201d",
-        "published": "Tue, 01 Dec 2026 17:46:18 +0000",
-        "url": "https://www.tikr.com/blog/broadcom-soars-6-on-google-chip-win-call-as-bernsteins-rasgon-says-broadcom-is-cheap?ref=yahoofinance&tlnk=yf-261201-vwg22f2f&.tsrc=rss",
         "source": "News AMD",
         "feed": "News AMD",
         "ticker": "AMD",
@@ -1617,15 +1617,6 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "D-WAVE QUANTUM (QBTS) Is Considered a Good Investment by Brokers: Is That True?",
-        "published": "Thu, 26 Nov 2026 13:30:04 +0000",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/d-wave-quantum-qbts-considered-133004513.html?.tsrc=rss",
-        "source": "News QBTS",
-        "feed": "News QBTS",
-        "ticker": "QBTS",
-        "verification": "Headline only; verify publisher"
-      },
-      {
         "title": "How Big Could D-Wave Stock's Next Fall Be?",
         "published": "Tue, 01 Dec 2026 18:22:50 +0000",
         "url": "https://www.trefis.com/stock/qbts/articles/630129/how-big-could-d-wave-stock-s-next-fall-be/2026-12-01?.tsrc=rss",
@@ -1674,6 +1665,15 @@
         "title": "Nvidia and AMD Send Quantum Computing Stocks Higher With New Deal",
         "published": "Tue, 01 Dec 2026 16:36:06 +0000",
         "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-send-quantum-computing-163606726.html?.tsrc=rss",
+        "source": "News QBTS",
+        "feed": "News QBTS",
+        "ticker": "QBTS",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "The Quantum Computing Market Is Getting More Crowded. Diraq Just Entered the Race.",
+        "published": "Tue, 01 Dec 2026 15:53:48 +0000",
+        "url": "https://www.barchart.com/story/news/9080912/the-quantum-computing-market-is-getting-more-crowded-diraq-just-entered-the-race?.tsrc=rss",
         "source": "News QBTS",
         "feed": "News QBTS",
         "ticker": "QBTS",
@@ -1808,15 +1808,6 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Rigetti Computing, Inc. (RGTI) Is a Trending Stock: Facts to Know Before Betting on It",
-        "published": "Fri, 27 Nov 2026 13:00:03 +0000",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-inc-rgti-trending-130003991.html?.tsrc=rss",
-        "source": "News RGTI",
-        "feed": "News RGTI",
-        "ticker": "RGTI",
-        "verification": "Headline only; verify publisher"
-      },
-      {
         "title": "IonQ Had a Negative November but It\u2019s Up 6% Today: Is $20 the \u2018Forever Floor\u2019 for IONQ Stock?",
         "published": "Tue, 01 Dec 2026 18:58:51 +0000",
         "url": "https://247wallst.com/investing/2026/12/01/ionq-had-a-negative-november-but-its-up-6-today-is-20-the-forever-floor-for-ionq-stock/?.tsrc=rss",
@@ -1856,6 +1847,15 @@
         "title": "IonQ Revenue Surged 336%. Could Its Stock Be Ready for Another Big Move?",
         "published": "Tue, 01 Dec 2026 18:03:19 +0000",
         "url": "https://247wallst.com/investing/2026/12/01/ionq-revenue-surged-336-could-its-stock-be-ready-for-another-big-move/?.tsrc=rss",
+        "source": "News RGTI",
+        "feed": "News RGTI",
+        "ticker": "RGTI",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "The Quantum Computing Market Is Getting More Crowded. Diraq Just Entered the Race.",
+        "published": "Tue, 01 Dec 2026 15:53:48 +0000",
+        "url": "https://www.barchart.com/story/news/9080912/the-quantum-computing-market-is-getting-more-crowded-diraq-just-entered-the-race?.tsrc=rss",
         "source": "News RGTI",
         "feed": "News RGTI",
         "ticker": "RGTI",
@@ -2026,18 +2026,18 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "D-Wave Quantum Shed Nearly 70% This Year: 280% Returns Await Those Who Get in Now According to This Wall Street Pro",
-        "published": "Tue, 01 Dec 2026 12:15:52 +0000",
-        "url": "https://247wallst.com/investing/2026/12/01/d-wave-quantum-shed-nearly-70-this-year-280-returns-await-those-who-get-in-now-according-to-this-wall-street-pro/?.tsrc=rss",
+        "title": "The Quantum Computing Market Is Getting More Crowded. Diraq Just Entered the Race.",
+        "published": "Tue, 01 Dec 2026 15:53:48 +0000",
+        "url": "https://www.barchart.com/story/news/9080912/the-quantum-computing-market-is-getting-more-crowded-diraq-just-entered-the-race?.tsrc=rss",
         "source": "News IONQ",
         "feed": "News IONQ",
         "ticker": "IONQ",
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "RGTI vs IONQ: Which Quantum Computing Stock Has More Upside Potential?",
-        "published": "Fri, 27 Nov 2026 16:06:00 +0000",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/rgti-vs-ionq-quantum-computing-160600573.html?.tsrc=rss",
+        "title": "D-Wave Quantum Shed Nearly 70% This Year: 280% Returns Await Those Who Get in Now According to This Wall Street Pro",
+        "published": "Tue, 01 Dec 2026 12:15:52 +0000",
+        "url": "https://247wallst.com/investing/2026/12/01/d-wave-quantum-shed-nearly-70-this-year-280-returns-await-those-who-get-in-now-according-to-this-wall-street-pro/?.tsrc=rss",
         "source": "News IONQ",
         "feed": "News IONQ",
         "ticker": "IONQ",
@@ -2509,9 +2509,9 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Earnings call transcript: Veru Inc Q2 2026 shows improved financials",
-        "published": "Mon, 01 Jun 2026 04:08:39 +0000",
-        "url": "https://stocktwits.com/news-articles/business/others/earnings-call-transcript-veru-inc-q2-2026-shows-improved-financials/cZ0ghW4ReuF?.tsrc=rss",
+        "title": "Novo Nordisk Tests Wegovy Combinations In Older Adults With Veru Trial",
+        "published": "Fri, 05 Jun 2026 06:09:13 +0000",
+        "url": "https://finance.yahoo.com/sectors/healthcare/articles/novo-nordisk-tests-wegovy-combinations-060913576.html?.tsrc=rss",
         "source": "News VERU",
         "feed": "News VERU",
         "ticker": "VERU",
@@ -2527,18 +2527,18 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Veru Teams Up With Novo Nordisk for Obesity Combination Therapy Trial (VERU)",
-        "published": "Thu, 04 Jun 2026 14:22:56 +0000",
-        "url": "https://investorshub.advfn.com/market-news/article/29805/veru-teams-up-with-novo-nordisk-for-obesity-combination-therapy-trial-veru?.tsrc=rss",
+        "title": "Earnings call transcript: Veru Inc Q2 2026 shows improved financials",
+        "published": "Mon, 01 Jun 2026 04:08:39 +0000",
+        "url": "https://stocktwits.com/news-articles/business/others/earnings-call-transcript-veru-inc-q2-2026-shows-improved-financials/cZ0ghW4ReuF?.tsrc=rss",
         "source": "News VERU",
         "feed": "News VERU",
         "ticker": "VERU",
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Novo Nordisk Tests Wegovy Combinations In Older Adults With Veru Trial",
-        "published": "Fri, 05 Jun 2026 06:09:13 +0000",
-        "url": "https://finance.yahoo.com/sectors/healthcare/articles/novo-nordisk-tests-wegovy-combinations-060913576.html?.tsrc=rss",
+        "title": "Veru Teams Up With Novo Nordisk for Obesity Combination Therapy Trial (VERU)",
+        "published": "Thu, 04 Jun 2026 14:22:56 +0000",
+        "url": "https://investorshub.advfn.com/market-news/article/29805/veru-teams-up-with-novo-nordisk-for-obesity-combination-therapy-trial-veru?.tsrc=rss",
         "source": "News VERU",
         "feed": "News VERU",
         "ticker": "VERU",
@@ -3040,15 +3040,6 @@
         "title": "BC-Most Active Stocks",
         "published": "Fri, 20 Nov 2026 16:46:06 +0000",
         "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-164606636.html?.tsrc=rss",
-        "source": "News PLUG",
-        "feed": "News PLUG",
-        "ticker": "PLUG",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Bloom Energy Tumbles 10% Despite BMO Upgrade With $230 Target; FuelCell Energy Slides 7%, Plug Power Drops 3%",
-        "published": "Fri, 20 Nov 2026 15:53:00 +0000",
-        "url": "https://247wallst.com/investing/2026/11/20/bloom-energy-tumbles-10-despite-bmo-upgrade-with-230-target-fuelcell-energy-slides-7-plug-power-drops-3/?.tsrc=rss",
         "source": "News PLUG",
         "feed": "News PLUG",
         "ticker": "PLUG",
@@ -4555,7 +4546,7 @@
       "quote_time": "2026-12-01T21:00:00+00:00",
       "change_pct": 2.700751796671108,
       "previous_close": 152.5500030517578,
-      "volume": 227976172,
+      "volume": 229901157,
       "indicators": {
         "rsi": 41.76267610432752,
         "macd": -14.445959062413124,
@@ -4563,7 +4554,7 @@
         "sma20": 164.44500198364258,
         "sma50": 199.46880157470704,
         "sma200": 202.37365028381348,
-        "relative_volume": 0.629571542004778
+        "relative_volume": 0.6348875176357139
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -4587,7 +4578,7 @@
       "quote_time": "2026-12-01T21:00:00+00:00",
       "change_pct": 8.396839806256384,
       "previous_close": 427.7799987792969,
-      "volume": 29105234,
+      "volume": 29460966,
       "indicators": {
         "rsi": 46.76079491753098,
         "macd": -27.41658778994912,
@@ -4595,7 +4586,7 @@
         "sma20": 478.1180023193359,
         "sma50": 540.2623980712891,
         "sma200": 436.40575004577636,
-        "relative_volume": 0.6214373781168901
+        "relative_volume": 0.6290327529347761
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -4619,7 +4610,7 @@
       "quote_time": "2026-12-01T21:00:00+00:00",
       "change_pct": 7.758617578134119,
       "previous_close": 23.780000686645508,
-      "volume": 30464533,
+      "volume": 30535686,
       "indicators": {
         "rsi": 44.27533467908148,
         "macd": -2.5969696056752625,
@@ -4627,7 +4618,7 @@
         "sma20": 26.00825023651123,
         "sma50": 33.26749984741211,
         "sma200": 32.117974853515626,
-        "relative_volume": 0.6188356428387085
+        "relative_volume": 0.6202809961121332
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -4651,7 +4642,7 @@
       "quote_time": "2026-12-01T21:00:00+00:00",
       "change_pct": 5.6418905304330025,
       "previous_close": 59.20000076293945,
-      "volume": 99442072,
+      "volume": 101040601,
       "indicators": {
         "rsi": 46.312587685929955,
         "macd": -6.548577869814359,
@@ -4659,7 +4650,7 @@
         "sma20": 57.42950000762939,
         "sma50": 84.494400100708,
         "sma200": 87.84664995193481,
-        "relative_volume": 0.6995602900736932
+        "relative_volume": 0.7108057055044097
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -4683,7 +4674,7 @@
       "quote_time": "2026-12-01T21:00:02+00:00",
       "change_pct": 10.714282523519113,
       "previous_close": 7.28000020980835,
-      "volume": 13682989,
+      "volume": 13716789,
       "indicators": {
         "rsi": 48.861603610576644,
         "macd": -0.705681874723691,
@@ -4691,7 +4682,7 @@
         "sma20": 7.880500054359436,
         "sma50": 9.75240002632141,
         "sma200": 11.837450029850006,
-        "relative_volume": 1.9394932338095487
+        "relative_volume": 1.9442842097653696
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -4715,7 +4706,7 @@
       "quote_time": "2026-12-01T21:00:00+00:00",
       "change_pct": 8.127211395565915,
       "previous_close": 2.8299999237060547,
-      "volume": 19959102,
+      "volume": 20002851,
       "indicators": {
         "rsi": 37.229671905112376,
         "macd": -0.49556539492483065,
@@ -4723,7 +4714,7 @@
         "sma20": 3.369250011444092,
         "sma50": 4.439700002670288,
         "sma200": 6.580875000953674,
-        "relative_volume": 0.9864052805698081
+        "relative_volume": 0.9885674141477441
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -4747,7 +4738,7 @@
       "quote_time": "2026-12-01T21:00:03+00:00",
       "change_pct": 7.329844807602126,
       "previous_close": 1.909999966621399,
-      "volume": 30351159,
+      "volume": 30409139,
       "indicators": {
         "rsi": 51.07644422807367,
         "macd": -0.16188791373076516,
@@ -4755,7 +4746,7 @@
         "sma20": 1.984999990463257,
         "sma50": 2.275600004196167,
         "sma200": 3.271099992990494,
-        "relative_volume": 1.4721544970783578
+        "relative_volume": 1.4749667625915333
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -4779,7 +4770,7 @@
       "quote_time": "2026-12-01T21:00:01+00:00",
       "change_pct": 8.374385763850277,
       "previous_close": 8.119999885559082,
-      "volume": 19492081,
+      "volume": 19782125,
       "indicators": {
         "rsi": 45.62347243685313,
         "macd": -1.2152186607127007,
@@ -4787,7 +4778,7 @@
         "sma20": 8.815000009536742,
         "sma50": 11.879499988555908,
         "sma200": 17.81307497024536,
-        "relative_volume": 1.107222134807654
+        "relative_volume": 1.123697704392459
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -4811,7 +4802,7 @@
       "quote_time": "2026-12-01T21:00:00+00:00",
       "change_pct": 11.335579908918202,
       "previous_close": 8.90999984741211,
-      "volume": 21131126,
+      "volume": 21218833,
       "indicators": {
         "rsi": 49.41558174022585,
         "macd": -0.9909862469041126,
@@ -4819,7 +4810,7 @@
         "sma20": 9.602499985694886,
         "sma50": 11.997899961471557,
         "sma200": 16.091550052165985,
-        "relative_volume": 1.1074253287641151
+        "relative_volume": 1.1120218161122062
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -4843,7 +4834,7 @@
       "quote_time": "2026-12-01T21:00:02+00:00",
       "change_pct": 6.207158251755929,
       "previous_close": 26.260000228881836,
-      "volume": 23358151,
+      "volume": 23460744,
       "indicators": {
         "rsi": 49.13841568781795,
         "macd": -2.2645682691836164,
@@ -4851,7 +4842,7 @@
         "sma20": 27.46550006866455,
         "sma50": 33.21940021514892,
         "sma200": 40.630350065231326,
-        "relative_volume": 0.9652607154073756
+        "relative_volume": 0.9695003058002876
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -4875,7 +4866,7 @@
       "quote_time": "2026-12-01T21:00:01+00:00",
       "change_pct": -4.702969397204648,
       "previous_close": 2.0199999809265137,
-      "volume": 5613188,
+      "volume": 6051540,
       "indicators": {
         "rsi": 27.478133379069035,
         "macd": -1.5783015384690167,
@@ -4883,7 +4874,7 @@
         "sma20": 6.802250015735626,
         "sma50": 7.190700001716614,
         "sma200": 18.90207505822182,
-        "relative_volume": 0.6541353768989451
+        "relative_volume": 0.7052189234921479
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -4907,7 +4898,7 @@
       "quote_time": "2026-12-01T21:00:00+00:00",
       "change_pct": -2.9282001453655226,
       "previous_close": 24.93000030517578,
-      "volume": 435427,
+      "volume": 435727,
       "indicators": {
         "rsi": 54.81811429748417,
         "macd": 0.7198358566784187,
@@ -4915,7 +4906,7 @@
         "sma20": 23.782250213623048,
         "sma50": 22.14170009613037,
         "sma200": 19.136075043678282,
-        "relative_volume": 1.0926101575830574
+        "relative_volume": 1.0933629428886882
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -5003,7 +4994,7 @@
       "quote_time": "2026-12-01T21:00:02+00:00",
       "change_pct": 6.333333333333346,
       "previous_close": 9.0,
-      "volume": 1003595,
+      "volume": 1003782,
       "indicators": {
         "rsi": 49.45786235657894,
         "macd": -0.12305660274471819,
@@ -5011,7 +5002,7 @@
         "sma20": 10.414000034332275,
         "sma50": 9.300200033187867,
         "sma200": 7.096750004291534,
-        "relative_volume": 1.2424113001064647
+        "relative_volume": 1.2426427987818465
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -5035,7 +5026,7 @@
       "quote_time": "2026-12-01T21:00:01+00:00",
       "change_pct": 5.504583925141815,
       "previous_close": 1.090000033378601,
-      "volume": 83349091,
+      "volume": 83430568,
       "indicators": {
         "rsi": 44.72453219312714,
         "macd": -0.11558012023537789,
@@ -5043,7 +5034,7 @@
         "sma20": 1.1915000081062317,
         "sma50": 1.4617999958992005,
         "sma200": 2.2944999980926513,
-        "relative_volume": 1.1514842150998734
+        "relative_volume": 1.1526098360066894
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -5067,7 +5058,7 @@
       "quote_time": "2026-12-01T21:00:01+00:00",
       "change_pct": 15.208521309569711,
       "previous_close": 56.349998474121094,
-      "volume": 8209129,
+      "volume": 8328418,
       "indicators": {
         "rsi": 55.28394268365728,
         "macd": -3.4468841165530364,
@@ -5075,7 +5066,7 @@
         "sma20": 54.69974994659424,
         "sma50": 69.71799980163574,
         "sma200": 82.32967477798462,
-        "relative_volume": 1.158110738984084
+        "relative_volume": 1.1749395489519467
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -5099,7 +5090,7 @@
       "quote_time": "2026-12-01T21:00:03+00:00",
       "change_pct": 3.494622859944929,
       "previous_close": 3.7200000286102295,
-      "volume": 32691113,
+      "volume": 32891686,
       "indicators": {
         "rsi": 38.043323453957925,
         "macd": -0.6687710848687813,
@@ -5107,7 +5098,7 @@
         "sma20": 4.294499981403351,
         "sma50": 5.788200011253357,
         "sma200": 9.434700030088425,
-        "relative_volume": 1.064961168843861
+        "relative_volume": 1.071495129817246
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -5131,7 +5122,7 @@
       "quote_time": "2026-12-01T21:00:02+00:00",
       "change_pct": 6.561925371545163,
       "previous_close": 21.639999389648438,
-      "volume": 8341439,
+      "volume": 8361988,
       "indicators": {
         "rsi": 47.347966916920356,
         "macd": -1.942801391844199,
@@ -5139,7 +5130,7 @@
         "sma20": 22.370000171661378,
         "sma50": 28.193000144958496,
         "sma200": 47.875499982833865,
-        "relative_volume": 0.7717766304900954
+        "relative_volume": 0.77367788973085
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -5163,7 +5154,7 @@
       "quote_time": "2026-12-01T21:00:01+00:00",
       "change_pct": 1.8420266123829299,
       "previous_close": 35.83000183105469,
-      "volume": 2204265,
+      "volume": 2204531,
       "indicators": {
         "rsi": 62.388938781454726,
         "macd": 0.7220843714732013,
@@ -5171,7 +5162,7 @@
         "sma20": 35.151000022888184,
         "sma50": 33.02449996948242,
         "sma200": 36.77337512016297,
-        "relative_volume": 0.9744675113394223
+        "relative_volume": 0.974585105348317
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -5195,7 +5186,7 @@
       "quote_time": "2026-12-01T21:02:53+00:00",
       "change_pct": -7.266439352296761,
       "previous_close": 2.890000104904175,
-      "volume": 96257487,
+      "volume": 96543550,
       "indicators": {
         "rsi": 38.84805266561616,
         "macd": -0.17388625108901,
@@ -5203,7 +5194,7 @@
         "sma20": 2.931500017642975,
         "sma50": 3.231800012588501,
         "sma200": 4.71130000948906,
-        "relative_volume": 1.9302281703161017
+        "relative_volume": 1.9359645226591162
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -5227,7 +5218,7 @@
       "quote_time": "2026-12-01T21:00:01+00:00",
       "change_pct": 3.8929406639405917,
       "previous_close": 4.110000133514404,
-      "volume": 15135444,
+      "volume": 15177767,
       "indicators": {
         "rsi": 35.44870453318137,
         "macd": -0.4624125817755145,
@@ -5235,7 +5226,7 @@
         "sma20": 4.675999999046326,
         "sma50": 5.699000024795533,
         "sma200": 6.586950008869171,
-        "relative_volume": 1.384548761032156
+        "relative_volume": 1.388420352589904
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -5259,7 +5250,7 @@
       "quote_time": "2026-12-01T21:00:00+00:00",
       "change_pct": 2.744810610744941,
       "previous_close": 13.479999542236328,
-      "volume": 47135038,
+      "volume": 47203751,
       "indicators": {
         "rsi": 42.918447618292866,
         "macd": -0.7274577473167412,
@@ -5267,7 +5258,7 @@
         "sma20": 14.79049997329712,
         "sma50": 15.34769998550415,
         "sma200": 16.919899978637694,
-        "relative_volume": 0.9494622605422254
+        "relative_volume": 0.9508463773919591
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -5291,7 +5282,7 @@
       "quote_time": "2026-12-01T21:00:00+00:00",
       "change_pct": 7.223142637131752,
       "previous_close": 54.27000045776367,
-      "volume": 14289194,
+      "volume": 14355237,
       "indicators": {
         "rsi": 53.84724275466834,
         "macd": -1.8417588868693358,
@@ -5299,7 +5290,7 @@
         "sma20": 54.35249996185303,
         "sma50": 59.620799713134765,
         "sma200": 77.12984994888306,
-        "relative_volume": 0.7439642044002055
+        "relative_volume": 0.7474027208029643
       },
       "indicator_session": "2026-12-01T14:30:00+00:00",
       "status": "success",
@@ -5321,18 +5312,236 @@
   "qualified_alerts": 0,
   "live_prices": false,
   "options_available": false,
-  "mode": "Directional research; reviewed evidence required",
-  "version": "1.3",
+  "mode": "Automated discovery; qualification requires verified evidence",
+  "discovery": {
+    "NVDA": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "AMD": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "SMCI": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "INTC": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "INFQ": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "SOUN": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "BBAI": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "QBTS": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "RGTI": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "IONQ": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "CAPR": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "FLGT": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "VERU": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "MDWD": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "CHPT": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "PLUG": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "HUT": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "SMR": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "OKLO": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "VSNT": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "NIO": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "BULL": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "SOFI": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    },
+    "RKLB": {
+      "errors": {
+        "discovery": "No module named 'yfinance'"
+      },
+      "news": [],
+      "events": [],
+      "fundamentals": {},
+      "contracts": []
+    }
+  },
+  "version": "1.4",
   "signals": [
     {
       "ticker": "NVDA",
       "direction": "CALL",
-      "score": 5,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5342,17 +5551,26 @@
       "contracts": [],
       "evidence": {},
       "price": 156.67,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "NVDA",
       "direction": "PUT",
-      "score": 15,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 15,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5362,17 +5580,26 @@
       "contracts": [],
       "evidence": {},
       "price": 156.67,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "AMD",
       "direction": "CALL",
-      "score": 5,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5382,17 +5609,26 @@
       "contracts": [],
       "evidence": {},
       "price": 463.7,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "AMD",
       "direction": "PUT",
-      "score": 15,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 15,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5402,17 +5638,26 @@
       "contracts": [],
       "evidence": {},
       "price": 463.7,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "SMCI",
       "direction": "CALL",
-      "score": 5,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5422,17 +5667,26 @@
       "contracts": [],
       "evidence": {},
       "price": 25.625,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "SMCI",
       "direction": "PUT",
-      "score": 15,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 15,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5442,17 +5696,26 @@
       "contracts": [],
       "evidence": {},
       "price": 25.625,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "INTC",
       "direction": "CALL",
-      "score": 5,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5462,17 +5725,26 @@
       "contracts": [],
       "evidence": {},
       "price": 62.54,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "INTC",
       "direction": "PUT",
-      "score": 10,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 10,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5482,17 +5754,26 @@
       "contracts": [],
       "evidence": {},
       "price": 62.54,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "INFQ",
       "direction": "CALL",
-      "score": 14,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 9,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5502,17 +5783,26 @@
       "contracts": [],
       "evidence": {},
       "price": 8.06,
-      "quote_time": "2026-12-01T21:00:02+00:00"
+      "quote_time": "2026-12-01T21:00:02+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "INFQ",
       "direction": "PUT",
-      "score": 19,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 10,
-        "volume": 9,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5522,17 +5812,26 @@
       "contracts": [],
       "evidence": {},
       "price": 8.06,
-      "quote_time": "2026-12-01T21:00:02+00:00"
+      "quote_time": "2026-12-01T21:00:02+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "SOUN",
       "direction": "CALL",
-      "score": 5,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5542,17 +5841,26 @@
       "contracts": [],
       "evidence": {},
       "price": 3.06,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "SOUN",
       "direction": "PUT",
-      "score": 15,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 15,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5562,17 +5870,26 @@
       "contracts": [],
       "evidence": {},
       "price": 3.06,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "BBAI",
       "direction": "CALL",
-      "score": 15,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 10,
-        "volume": 5,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5582,17 +5899,26 @@
       "contracts": [],
       "evidence": {},
       "price": 2.05,
-      "quote_time": "2026-12-01T21:00:03+00:00"
+      "quote_time": "2026-12-01T21:00:03+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "BBAI",
       "direction": "PUT",
-      "score": 10,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 5,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5602,17 +5928,26 @@
       "contracts": [],
       "evidence": {},
       "price": 2.05,
-      "quote_time": "2026-12-01T21:00:03+00:00"
+      "quote_time": "2026-12-01T21:00:03+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "QBTS",
       "direction": "CALL",
-      "score": 6,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 1,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5622,17 +5957,26 @@
       "contracts": [],
       "evidence": {},
       "price": 8.8,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "QBTS",
       "direction": "PUT",
-      "score": 16,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 15,
-        "volume": 1,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5642,17 +5986,26 @@
       "contracts": [],
       "evidence": {},
       "price": 8.8,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "RGTI",
       "direction": "CALL",
-      "score": 6,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 1,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5662,17 +6015,26 @@
       "contracts": [],
       "evidence": {},
       "price": 9.92,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "RGTI",
       "direction": "PUT",
-      "score": 11,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 10,
-        "volume": 1,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5682,17 +6044,26 @@
       "contracts": [],
       "evidence": {},
       "price": 9.92,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "IONQ",
       "direction": "CALL",
-      "score": 5,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5702,17 +6073,26 @@
       "contracts": [],
       "evidence": {},
       "price": 27.89,
-      "quote_time": "2026-12-01T21:00:02+00:00"
+      "quote_time": "2026-12-01T21:00:02+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "IONQ",
       "direction": "PUT",
-      "score": 10,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 10,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5722,17 +6102,26 @@
       "contracts": [],
       "evidence": {},
       "price": 27.89,
-      "quote_time": "2026-12-01T21:00:02+00:00"
+      "quote_time": "2026-12-01T21:00:02+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "CAPR",
       "direction": "CALL",
       "score": 0,
-      "coverage": 35,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 0,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5742,17 +6131,26 @@
       "contracts": [],
       "evidence": {},
       "price": 1.925,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "CAPR",
       "direction": "PUT",
-      "score": 15,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 15,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5762,17 +6160,26 @@
       "contracts": [],
       "evidence": {},
       "price": 1.925,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "FLGT",
       "direction": "CALL",
-      "score": 16,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 15,
-        "volume": 1,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5782,17 +6189,26 @@
       "contracts": [],
       "evidence": {},
       "price": 24.2,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "FLGT",
       "direction": "PUT",
-      "score": 6,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 1,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5802,17 +6218,26 @@
       "contracts": [],
       "evidence": {},
       "price": 24.2,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "VERU",
       "direction": "CALL",
-      "score": 5,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5822,17 +6247,26 @@
       "contracts": [],
       "evidence": {},
       "price": 2.16,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "VERU",
       "direction": "PUT",
-      "score": 10,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 10,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5842,17 +6276,26 @@
       "contracts": [],
       "evidence": {},
       "price": 2.16,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "MDWD",
       "direction": "CALL",
-      "score": 5,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5862,17 +6305,26 @@
       "contracts": [],
       "evidence": {},
       "price": 13.65,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "MDWD",
       "direction": "PUT",
-      "score": 10,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 10,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5882,17 +6334,26 @@
       "contracts": [],
       "evidence": {},
       "price": 13.65,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "CHPT",
       "direction": "CALL",
-      "score": 7,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 2,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5902,17 +6363,26 @@
       "contracts": [],
       "evidence": {},
       "price": 9.57,
-      "quote_time": "2026-12-01T21:00:02+00:00"
+      "quote_time": "2026-12-01T21:00:02+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "CHPT",
       "direction": "PUT",
-      "score": 12,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 10,
-        "volume": 2,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5922,17 +6392,26 @@
       "contracts": [],
       "evidence": {},
       "price": 9.57,
-      "quote_time": "2026-12-01T21:00:02+00:00"
+      "quote_time": "2026-12-01T21:00:02+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "PLUG",
       "direction": "CALL",
-      "score": 7,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 2,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5942,17 +6421,26 @@
       "contracts": [],
       "evidence": {},
       "price": 1.15,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "PLUG",
       "direction": "PUT",
-      "score": 17,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 15,
-        "volume": 2,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5962,17 +6450,26 @@
       "contracts": [],
       "evidence": {},
       "price": 1.15,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "HUT",
       "direction": "CALL",
-      "score": 12,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 10,
-        "volume": 2,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -5982,17 +6479,26 @@
       "contracts": [],
       "evidence": {},
       "price": 64.92,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "HUT",
       "direction": "PUT",
-      "score": 7,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 2,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6002,17 +6508,26 @@
       "contracts": [],
       "evidence": {},
       "price": 64.92,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "SMR",
       "direction": "CALL",
-      "score": 6,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 1,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6022,17 +6537,26 @@
       "contracts": [],
       "evidence": {},
       "price": 3.85,
-      "quote_time": "2026-12-01T21:00:03+00:00"
+      "quote_time": "2026-12-01T21:00:03+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "SMR",
       "direction": "PUT",
-      "score": 16,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 15,
-        "volume": 1,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6042,17 +6566,26 @@
       "contracts": [],
       "evidence": {},
       "price": 3.85,
-      "quote_time": "2026-12-01T21:00:03+00:00"
+      "quote_time": "2026-12-01T21:00:03+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "OKLO",
       "direction": "CALL",
-      "score": 5,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6062,17 +6595,26 @@
       "contracts": [],
       "evidence": {},
       "price": 23.06,
-      "quote_time": "2026-12-01T21:00:02+00:00"
+      "quote_time": "2026-12-01T21:00:02+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "OKLO",
       "direction": "PUT",
-      "score": 10,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 10,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6082,17 +6624,26 @@
       "contracts": [],
       "evidence": {},
       "price": 23.06,
-      "quote_time": "2026-12-01T21:00:02+00:00"
+      "quote_time": "2026-12-01T21:00:02+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "VSNT",
       "direction": "CALL",
-      "score": 15,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 15,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6102,17 +6653,26 @@
       "contracts": [],
       "evidence": {},
       "price": 36.49,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "VSNT",
       "direction": "PUT",
-      "score": 5,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6122,7 +6682,16 @@
       "contracts": [],
       "evidence": {},
       "price": 36.49,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "NIO",
@@ -6142,7 +6711,16 @@
       "contracts": [],
       "evidence": {},
       "price": 2.68,
-      "quote_time": "2026-12-01T21:02:53+00:00"
+      "quote_time": "2026-12-01T21:02:53+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": 5,
+        "volume": 9,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 14
     },
     {
       "ticker": "NIO",
@@ -6162,17 +6740,26 @@
       "contracts": [],
       "evidence": {},
       "price": 2.68,
-      "quote_time": "2026-12-01T21:02:53+00:00"
+      "quote_time": "2026-12-01T21:02:53+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": 15,
+        "volume": 9,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 24
     },
     {
       "ticker": "BULL",
       "direction": "CALL",
-      "score": 9,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 4,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6182,17 +6769,26 @@
       "contracts": [],
       "evidence": {},
       "price": 4.27,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "BULL",
       "direction": "PUT",
-      "score": 19,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 15,
-        "volume": 4,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6202,17 +6798,26 @@
       "contracts": [],
       "evidence": {},
       "price": 4.27,
-      "quote_time": "2026-12-01T21:00:01+00:00"
+      "quote_time": "2026-12-01T21:00:01+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "SOFI",
       "direction": "CALL",
       "score": 0,
-      "coverage": 35,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 0,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6222,17 +6827,26 @@
       "contracts": [],
       "evidence": {},
       "price": 13.85,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "SOFI",
       "direction": "PUT",
-      "score": 20,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 20,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6242,17 +6856,26 @@
       "contracts": [],
       "evidence": {},
       "price": 13.85,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "RKLB",
       "direction": "CALL",
-      "score": 10,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 10,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6262,17 +6885,26 @@
       "contracts": [],
       "evidence": {},
       "price": 58.19,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     },
     {
       "ticker": "RKLB",
       "direction": "PUT",
-      "score": 5,
-      "coverage": 35,
+      "score": 0,
+      "coverage": 0,
       "components": {
         "news": null,
-        "technical": 5,
-        "volume": 0,
+        "technical": null,
+        "volume": null,
         "catalyst": null,
         "options": null,
         "fundamentals": null
@@ -6282,7 +6914,16 @@
       "contracts": [],
       "evidence": {},
       "price": 58.19,
-      "quote_time": "2026-12-01T21:00:00+00:00"
+      "quote_time": "2026-12-01T21:00:00+00:00",
+      "discovery_components": {
+        "news": null,
+        "technical": null,
+        "volume": null,
+        "catalyst": null,
+        "options": null,
+        "fundamentals": null
+      },
+      "discovery_score": 0
     }
   ]
 }
