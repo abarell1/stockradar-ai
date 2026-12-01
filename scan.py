@@ -69,4 +69,8 @@ if __name__=='__main__':
     count=sum(q['status']=='success' for q in quotes);sources['Market quotes']={'status':'success' if count==len(quotes) else 'partial' if count else 'unavailable','count':count,'last_success':stamp if count else old.get('sources',{}).get('Market quotes',{}).get('last_success')}
     status='success' if all(s['status']=='success' for s in sources.values()) else 'partial' if count or any(s['status']=='success' for s in sources.values()) else 'unavailable'
     data={'last_scan':stamp,'status':status,'sources':sources,'results':results,'quotes':quotes,'qualified_alerts':0,'live_prices':False,'options_available':False,'mode':'Watchlist research; provisional technical scores only'}
+    from signals import assess
+    try: evidence=json.loads(Path('evidence.json').read_text())
+    except (OSError,ValueError): evidence={}
+    data['version']='1.3'; data['signals']=[a for q in quotes for a in assess(q,evidence,datetime.now(timezone.utc))]; data['qualified_alerts']=sum(a['qualified'] for a in data['signals']); data['options_available']=any(a['contracts'] for a in data['signals']); data['mode']='Directional research; reviewed evidence required'
     path.parent.mkdir(exist_ok=True);path.write_text(json.dumps(data,indent=2,allow_nan=False));print('Quote successes:',count,'of',len(quotes),'|',status)
