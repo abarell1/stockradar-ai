@@ -34,3 +34,16 @@ def assess(q, evidence, now):
         label=('STRONG BUY' if score>=90 else 'BUY') if qualified and bull else ('STRONG PUT' if score>=90 else 'PUT') if qualified else 'UNCONFIRMED' if not complete else 'WATCH' if score>=70 else 'WAIT' if score>=60 else 'NO TRADE'
         out.append(dict(ticker=q['ticker'],direction=direction,score=score,coverage=sum(cap for key,cap in zip(parts,(30,20,15,15,10,10)) if parts[key] is not None),components=parts,qualified=qualified,label=label,contracts=contracts if qualified else [],evidence=reviewed,price=p,quote_time=q.get('quote_time')))
     return out
+
+def provisional(a,d):
+    """Separate discovery score; never promotes an unverified signal."""
+    parts=dict(a['components']); direction=a['direction']; f=d.get('fundamentals',{})
+    if parts['news'] is None and d.get('news'):
+        parts['news']=min(15,5*sum(h['direction']==direction for h in d['news']))
+    if parts['catalyst'] is None and d.get('events'):parts['catalyst']=5
+    if parts['options'] is None and any(c['type']==direction for c in d.get('contracts',[])):parts['options']=5
+    if parts['fundamentals'] is None and all(k in f for k in ('totalCash','totalDebt','revenueGrowth','profitMargins')):
+        checks=[f['totalCash']>=f['totalDebt'],f['revenueGrowth']>0,f['profitMargins']>0]
+        parts['fundamentals']=sum(2 for x in checks if x==(direction=='CALL'))
+    a['discovery_components']=parts;a['discovery_score']=sum(v for v in parts.values() if v is not None)
+    return a
