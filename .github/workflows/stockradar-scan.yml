@@ -16,181 +16,27 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Scan market intelligence
-        run: |
-          python - <<'PY'
-          import json
-          import urllib.request
-          import xml.etree.ElementTree as ET
-          from datetime import datetime, timezone
-          from pathlib import Path
-
-          now = datetime.now(timezone.utc).isoformat()
-
-          path = Path("data/market.json")
-          previous = {}
-
-          if path.exists():
-              try:
-                  previous = json.loads(path.read_text())
-              except Exception:
-                  pass
-
-          sources = {
-              "SEC EDGAR": (
-                  "https://www.sec.gov/cgi-bin/browse-edgar"
-                  "?action=getcurrent&type=8-K"
-                  "&owner=include&count=100&output=atom"
-              ),
-              "FDA": (
-                  "https://www.fda.gov/about-fda/"
-                  "contact-fda/stay-informed/rss-feeds/"
-                  "press-releases/rss.xml"
-              )
-          }
-
-          results = {}
-          statuses = {}
-
-          for source, url in sources.items():
-              try:
-                  request = urllib.request.Request(
-                      url,
-                      headers={
-                          "User-Agent": (
-                              "StockRadar Research "
-                              "https://github.com/"
-                              "abarell1/stockradar-ai"
-                          ),
-                          "Accept": "application/xml, text/xml, */*"
-                      }
-                  )
-
-                  with urllib.request.urlopen(
-                      request, timeout=30
-                  ) as response:
-                      root = ET.fromstring(response.read())
-
-                  items = []
-
-                  ns = {
-                      "a": "http://www.w3.org/2005/Atom"
-                  }
-
-                  for entry in root.findall("a:entry", ns):
-                      link = entry.find("a:link", ns)
-
-                      items.append({
-                          "title": entry.findtext(
-                              "a:title", "", ns
-                          ),
-                          "published": entry.findtext(
-                              "a:updated", "", ns
-                          ),
-                          "url": (
-                              link.get("href", "")
-                              if link is not None else ""
-                          ),
-                          "source": source,
-                          "score": None
-                      })
-
-                  for entry in root.findall(".//item"):
-                      items.append({
-                          "title": entry.findtext("title", ""),
-                          "published": entry.findtext(
-                              "pubDate", ""
-                          ),
-                          "url": entry.findtext("link", ""),
-                          "source": source,
-                          "score": None
-                      })
-
-                  if not items:
-                      raise RuntimeError("No feed items returned")
-
-                  results[source] = items
-
-                  statuses[source] = {
-                      "status": "success",
-                      "count": len(items),
-                      "last_success": now
-                  }
-
-                  print(f"{source}: {len(items)} items")
-
-              except Exception as error:
-                  print(f"{source}: {error}")
-
-                  results[source] = previous.get(
-                      "results", {}
-                  ).get(source, [])
-
-                  statuses[source] = {
-                      "status": "unavailable",
-                      "error": str(error),
-                      "last_success": previous.get(
-                          "sources", {}
-                      ).get(source, {}).get("last_success"),
-                      "cached": bool(results[source])
-                  }
-
-          success_count = sum(
-              s["status"] == "success"
-              for s in statuses.values()
-          )
-
-          data = {
-              "last_scan": now,
-              "status": (
-                  "success" if success_count == len(sources)
-                  else "partial" if success_count
-                  else "unavailable"
-              ),
-              "mode": "Automatic source monitoring",
-              "qualified_alerts": 0,
-              "sources": statuses,
-              "results": results,
-              "filings": results.get("SEC EDGAR", []),
-              "filing_count": len(
-                  results.get("SEC EDGAR", [])
-              ),
-              "news": results.get("FDA", []),
-              "live_prices": False,
-              "options_available": False
-          }
-
-          path.parent.mkdir(exist_ok=True)
-
-          path.write_text(
-              json.dumps(data, indent=2),
-              encoding="utf-8"
-          )
-
-          print("Market data file created")
-          print(f"Scan status: {data['status']}")
-          PY
+      - name: Scan watchlist
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python scan.py
 
       - name: Save scan results
         run: |
-          git config user.name "StockRadar Bot"
-          git config user.email "stockradar-bot@users.noreply.github.com"
+          git config user.name 'StockRadar Bot'
+          git config user.email 'stockradar-bot@users.noreply.github.com'
           git add data/market.json
 
-          if git diff --cached --quiet; then
-            echo "No changes"
-          else
-            git commit -m "Update StockRadar market data"
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update StockRadar market data'
             git push
           fi
