@@ -1,11 +1,11 @@
 {
-  "last_scan": "2026-12-01T22:28:24.917081+00:00",
+  "last_scan": "2026-12-01T22:48:28.637122+00:00",
   "status": "partial",
   "sources": {
     "FDA": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "SEC EDGAR": {
       "status": "unavailable",
@@ -16,127 +16,127 @@
     "News NVDA": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News AMD": {
       "status": "success",
-      "count": 19,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "count": 20,
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News SMCI": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News INTC": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News INFQ": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News SOUN": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News BBAI": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News QBTS": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News RGTI": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News IONQ": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News CAPR": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News FLGT": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News VERU": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News MDWD": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News CHPT": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News PLUG": {
       "status": "success",
       "count": 16,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News HUT": {
       "status": "success",
       "count": 18,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News SMR": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News OKLO": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News VSNT": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News NIO": {
       "status": "success",
       "count": 19,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News BULL": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News SOFI": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "News RKLB": {
       "status": "success",
       "count": 20,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     },
     "Market quotes": {
       "status": "success",
       "count": 24,
-      "last_success": "2026-12-01T22:28:24.917081+00:00"
+      "last_success": "2026-12-01T22:48:28.637122+00:00"
     }
   },
   "results": {
@@ -334,6 +334,24 @@
         "verification": "Headline only; verify publisher"
       },
       {
+        "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+        "published": "Tue, 01 Dec 2026 22:34:12 +0000",
+        "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+        "source": "News NVDA",
+        "feed": "News NVDA",
+        "ticker": "NVDA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "Nvidia Clashes With Politics As Mr. Huang Goes To Washington",
+        "published": "Tue, 01 Dec 2026 22:25:54 +0000",
+        "url": "https://finance.yahoo.com/m/c14b2efe-af0f-37b9-a9e6-aab835808079/nvidia-clashes-with-politics.html?.tsrc=rss",
+        "source": "News NVDA",
+        "feed": "News NVDA",
+        "ticker": "NVDA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
         "title": "Jensen Huang\u2019s Denny\u2019s Plaque Still Says $1 Trillion. It\u2019s Back on the Wall, Nvidia Is Worth More Than 3 Times That and He Faces Congress This Week",
         "published": "Tue, 01 Dec 2026 22:23:00 +0000",
         "url": "https://247wallst.com/investing/2026/12/01/jensen-huangs-dennys-plaque-still-says-1-trillion-its-back-on-the-wall-nvidia-is-worth-more-than-3-times-that-and-he-faces-congress-this-week/?.tsrc=rss",
@@ -343,9 +361,9 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
-        "published": "Tue, 01 Dec 2026 22:13:12 +0000",
-        "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+        "title": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
+        "published": "Tue, 01 Dec 2026 22:18:00 +0000",
+        "url": "https://www.tikr.com/blog/intel-soars-6-as-chip-stocks-rebound-from-november-rout-and-trump-eyes-nvidia-stake?ref=yahoofinance&tlnk=yf-261201-wrw2m558&.tsrc=rss",
         "source": "News NVDA",
         "feed": "News NVDA",
         "ticker": "NVDA",
@@ -424,9 +442,18 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Citi Trends, Inc. Q3 2026 Earnings Call Summary",
-        "published": "Tue, 01 Dec 2026 21:49:16 +0000",
-        "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-citi-trends-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+        "title": "Viking Therapeutics Now Has an Injection and a Pill in Phase 3. Is the Stock a Buy Near Its 52-Week Low?",
+        "published": "Tue, 01 Dec 2026 22:20:02 +0000",
+        "url": "https://www.fool.com/investing/2026/12/01/viking-therapeutics-now-has-an-injection-and-a-pill-in-phase-3-is-the-stock-a-buy-near-its-52-week-low/?.tsrc=rss",
+        "source": "News NVDA",
+        "feed": "News NVDA",
+        "ticker": "NVDA",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "Why Infleqtion Stock Soared 10.7% Today",
+        "published": "Tue, 01 Dec 2026 22:16:52 +0000",
+        "url": "https://www.fool.com/investing/2026/12/01/why-infleqtion-stock-soared-10-7-today/?.tsrc=rss",
         "source": "News NVDA",
         "feed": "News NVDA",
         "ticker": "NVDA",
@@ -442,15 +469,6 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf'",
-        "published": "Tue, 01 Dec 2026 21:46:32 +0000",
-        "url": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-on-ai-chips-we-cant-keep-them-on-the-shelf-214632582.html?.tsrc=rss",
-        "source": "News NVDA",
-        "feed": "News NVDA",
-        "ticker": "NVDA",
-        "verification": "Headline only; verify publisher"
-      },
-      {
         "title": "The Best 3 Tech Stocks to Buy for 2027",
         "published": "Tue, 01 Dec 2026 21:57:01 +0000",
         "url": "https://www.fool.com/investing/2026/12/01/the-best-3-tech-stocks-to-buy-for-2027/?.tsrc=rss",
@@ -460,27 +478,9 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "AMD\u2019s AI Growth Could Outrun Wall Street\u2019s Forecasts",
-        "published": "Tue, 01 Dec 2026 21:46:00 +0000",
-        "url": "https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html?.tsrc=rss",
-        "source": "News NVDA",
-        "feed": "News NVDA",
-        "ticker": "NVDA",
-        "verification": "Headline only; verify publisher"
-      },
-      {
         "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
         "published": "Tue, 01 Dec 2026 22:22:50 +0000",
         "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
-        "source": "News NVDA",
-        "feed": "News NVDA",
-        "ticker": "NVDA",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Is Jensen Huang Nvidia's biggest risk?",
-        "published": "Tue, 01 Dec 2026 21:44:35 +0000",
-        "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html?.tsrc=rss",
         "source": "News NVDA",
         "feed": "News NVDA",
         "ticker": "NVDA",
@@ -579,9 +579,9 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "AMD's Waymo Deal Is Bigger Than It Looks",
-        "published": "Tue, 01 Dec 2026 18:27:12 +0000",
-        "url": "https://www.fool.com/investing/2026/12/01/amd-s-waymo-deal-is-a-bigger-than-it-looks/?.tsrc=rss",
+        "title": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
+        "published": "Tue, 01 Dec 2026 22:18:00 +0000",
+        "url": "https://www.tikr.com/blog/intel-soars-6-as-chip-stocks-rebound-from-november-rout-and-trump-eyes-nvidia-stake?ref=yahoofinance&tlnk=yf-261201-wrw2m558&.tsrc=rss",
         "source": "News AMD",
         "feed": "News AMD",
         "ticker": "AMD",
@@ -645,6 +645,15 @@
         "title": "Update: US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade",
         "published": "Tue, 01 Dec 2026 18:44:28 +0000",
         "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-184428527.html?.tsrc=rss",
+        "source": "News AMD",
+        "feed": "News AMD",
+        "ticker": "AMD",
+        "verification": "Headline only; verify publisher"
+      },
+      {
+        "title": "Stock Market Today, Dec. 1: Marvell Technology Surges 6% Ahead of Earnings on AI Infrastructure Demand",
+        "published": "Tue, 01 Dec 2026 22:15:59 +0000",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/?.tsrc=rss",
         "source": "News AMD",
         "feed": "News AMD",
         "ticker": "AMD",
@@ -835,6 +844,15 @@
         "verification": "Headline only; verify publisher"
       },
       {
+        "title": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
+        "published": "Tue, 01 Dec 2026 22:18:00 +0000",
+        "url": "https://www.tikr.com/blog/intel-soars-6-as-chip-stocks-rebound-from-november-rout-and-trump-eyes-nvidia-stake?ref=yahoofinance&tlnk=yf-261201-wrw2m558&.tsrc=rss",
+        "source": "News INTC",
+        "feed": "News INTC",
+        "ticker": "INTC",
+        "verification": "Headline only; verify publisher"
+      },
+      {
         "title": "AMD Soars 9% on Multiyear Waymo Chip Deal in One of Physical AI\u2019s \u201cMost Transformative Applications\u201d",
         "published": "Tue, 01 Dec 2026 20:32:01 +0000",
         "url": "https://www.tikr.com/blog/amd-soars-9-on-multiyear-waymo-chip-deal-in-one-of-physical-ais-most-transformative-applications?ref=yahoofinance&tlnk=yf-261201-p23j3q8v&.tsrc=rss",
@@ -916,15 +934,6 @@
         "verification": "Headline only; verify publisher"
       },
       {
-        "title": "Nvidia Gains on Trump\u2019s Government Stake Plan as Huang Heads to Washington",
-        "published": "Tue, 01 Dec 2026 15:59:00 +0000",
-        "url": "https://finance.yahoo.com/m/630e32f1-72af-393f-8afd-dbeb4c9c9e0b/nvidia-gains-on-trump%E2%80%99s.html?.tsrc=rss",
-        "source": "News INTC",
-        "feed": "News INTC",
-        "ticker": "INTC",
-        "verification": "Headline only; verify publisher"
-      },
-      {
         "title": "AMD\u2019s Waymo deal: strategic credibility win but limited near-term earnings impact",
         "published": "Tue, 01 Dec 2026 20:37:33 +0000",
         "url": "https://finance.yahoo.com/markets/stocks/articles/amd-waymo-deal-strategic-credibility-203733662.html?.tsrc=rss",
@@ -998,6 +1007,15 @@
       }
     ],
     "News INFQ": [
+      {
+        "title": "Why Infleqtion Stock Soared 10.7% Today",
+        "published": "Tue, 01 Dec 2026 22:16:52 +0000",
+        "url": "https://www.fool.com/investing/2026/12/01/why-infleqtion-stock-soared-10-7-today/?.tsrc=rss",
+        "source": "News INFQ",
+        "feed": "News INFQ",
+        "ticker": "INFQ",
+        "verification": "Headline only; verify publisher"
+      },
       {
         "title": "Infleqtion gains 14% on expanded Nvidia quantum-GPU research collaboration",
         "published": "Tue, 01 Dec 2026 14:00:43 +0000",
@@ -1110,15 +1128,6 @@
         "title": "Infleqtion Reports Third Quarter 2026 Record Revenue Results, Achieves 30-Logical-Qubit Milestone and Maintains Full-Year Revenue Guidance",
         "published": "Mon, 16 Nov 2026 21:05:00 +0000",
         "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-reports-third-quarter-2026-210500294.html?.tsrc=rss",
-        "source": "News INFQ",
-        "feed": "News INFQ",
-        "ticker": "INFQ",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Dear Infleqtion Stock Fans, Mark Your Calendars for November 16",
-        "published": "Sat, 14 Nov 2026 18:30:02 +0000",
-        "url": "https://www.barchart.com/story/news/8839054/dear-infleqtion-stock-fans-mark-your-calendars-for-november-16?.tsrc=rss",
         "source": "News INFQ",
         "feed": "News INFQ",
         "ticker": "INFQ",
@@ -2509,9 +2518,18 @@
         "verification": "Headline only; verify publisher"
       },
       {
+        "title": "Veru And 2 Other Intriguing Penny Stocks To Watch",
+        "published": "Fri, 05 Jun 2026 12:05:14 +0000",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/veru-2-other-intriguing-penny-120514049.html?.tsrc=rss",
+        "source": "News VERU",
+        "feed": "News VERU",
+        "ticker": "VERU",
+        "verification": "Headline only; verify publisher"
+      },
+      {
         "title": "Earnings call transcript: Veru Inc Q2 2026 shows improved financials",
-        "published": "Mon, 01 Jun 2026 04:11:24 +0000",
-        "url": "https://stocktwits.com/news-articles/business/others/earnings-call-transcript-veru-inc-q2-2026-shows-improved-financials/cZ0gh0sReu8?.tsrc=rss",
+        "published": "Mon, 01 Jun 2026 04:08:39 +0000",
+        "url": "https://stocktwits.com/news-articles/business/others/earnings-call-transcript-veru-inc-q2-2026-shows-improved-financials/cZ0ghW4ReuF?.tsrc=rss",
         "source": "News VERU",
         "feed": "News VERU",
         "ticker": "VERU",
@@ -2539,15 +2557,6 @@
         "title": "Novo Nordisk Tests Wegovy Combinations In Older Adults With Veru Trial",
         "published": "Fri, 05 Jun 2026 06:09:13 +0000",
         "url": "https://finance.yahoo.com/sectors/healthcare/articles/novo-nordisk-tests-wegovy-combinations-060913576.html?.tsrc=rss",
-        "source": "News VERU",
-        "feed": "News VERU",
-        "ticker": "VERU",
-        "verification": "Headline only; verify publisher"
-      },
-      {
-        "title": "Veru And 2 Other Intriguing Penny Stocks To Watch",
-        "published": "Fri, 05 Jun 2026 12:05:14 +0000",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/veru-2-other-intriguing-penny-120514049.html?.tsrc=rss",
         "source": "News VERU",
         "feed": "News VERU",
         "ticker": "VERU",
@@ -5328,6 +5337,28 @@
           "reason": "Headline heuristic; relevance and impact require original-source review"
         },
         {
+          "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+          "published": "Tue, 01 Dec 2026 22:34:12 +0000",
+          "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+          "source": "News NVDA",
+          "feed": "News NVDA",
+          "ticker": "NVDA",
+          "verification": "Headline only; verify publisher",
+          "direction": "neutral",
+          "reason": "Headline heuristic; relevance and impact require original-source review"
+        },
+        {
+          "title": "Nvidia Clashes With Politics As Mr. Huang Goes To Washington",
+          "published": "Tue, 01 Dec 2026 22:25:54 +0000",
+          "url": "https://finance.yahoo.com/m/c14b2efe-af0f-37b9-a9e6-aab835808079/nvidia-clashes-with-politics.html?.tsrc=rss",
+          "source": "News NVDA",
+          "feed": "News NVDA",
+          "ticker": "NVDA",
+          "verification": "Headline only; verify publisher",
+          "direction": "neutral",
+          "reason": "Headline heuristic; relevance and impact require original-source review"
+        },
+        {
           "title": "Jensen Huang\u2019s Denny\u2019s Plaque Still Says $1 Trillion. It\u2019s Back on the Wall, Nvidia Is Worth More Than 3 Times That and He Faces Congress This Week",
           "published": "Tue, 01 Dec 2026 22:23:00 +0000",
           "url": "https://247wallst.com/investing/2026/12/01/jensen-huangs-dennys-plaque-still-says-1-trillion-its-back-on-the-wall-nvidia-is-worth-more-than-3-times-that-and-he-faces-congress-this-week/?.tsrc=rss",
@@ -5339,9 +5370,9 @@
           "reason": "Headline heuristic; relevance and impact require original-source review"
         },
         {
-          "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
-          "published": "Tue, 01 Dec 2026 22:13:12 +0000",
-          "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+          "title": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
+          "published": "Tue, 01 Dec 2026 22:18:00 +0000",
+          "url": "https://www.tikr.com/blog/intel-soars-6-as-chip-stocks-rebound-from-november-rout-and-trump-eyes-nvidia-stake?ref=yahoofinance&tlnk=yf-261201-wrw2m558&.tsrc=rss",
           "source": "News NVDA",
           "feed": "News NVDA",
           "ticker": "NVDA",
@@ -5414,17 +5445,6 @@
           "verification": "Headline only; verify publisher",
           "direction": "neutral",
           "reason": "Headline heuristic; relevance and impact require original-source review"
-        },
-        {
-          "title": "Is Jensen Huang Nvidia's biggest risk?",
-          "published": "Tue, 01 Dec 2026 21:44:35 +0000",
-          "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html?.tsrc=rss",
-          "source": "News NVDA",
-          "feed": "News NVDA",
-          "ticker": "NVDA",
-          "verification": "Headline only; verify publisher",
-          "direction": "neutral",
-          "reason": "Headline heuristic; relevance and impact require original-source review"
         }
       ],
       "events": [],
@@ -5453,7 +5473,7 @@
           "break_even": 222.14,
           "symbol": "NVDA261218C00222000",
           "last_trade": "2026-12-01 20:38:39+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.456312+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.368698+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5474,7 +5494,7 @@
           "break_even": 210.24,
           "symbol": "NVDA261218C00210000",
           "last_trade": "2026-12-01 20:58:07+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.455813+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.368405+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5495,7 +5515,7 @@
           "break_even": 119.57,
           "symbol": "NVDA261218P00120000",
           "last_trade": "2026-12-01 20:59:07+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.470740+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.377705+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5516,7 +5536,7 @@
           "break_even": 117.63,
           "symbol": "NVDA261218P00118000",
           "last_trade": "2026-12-01 19:53:00+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.470602+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.377638+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5537,7 +5557,7 @@
           "break_even": 104.84,
           "symbol": "NVDA261218P00105000",
           "last_trade": "2026-12-01 20:55:06+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.469895+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.377191+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5558,7 +5578,7 @@
           "break_even": 114.7,
           "symbol": "NVDA261218P00115000",
           "last_trade": "2026-12-01 20:56:11+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.470443+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.377541+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5579,7 +5599,7 @@
           "break_even": 114.57,
           "symbol": "NVDA261224P00115000",
           "last_trade": "2026-12-01 20:49:08+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.533173+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.489035+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5600,7 +5620,7 @@
           "break_even": 200.42,
           "symbol": "NVDA261218C00200000",
           "last_trade": "2026-12-01 20:59:50+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.455574+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.368268+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5621,7 +5641,7 @@
           "break_even": 220.24,
           "symbol": "NVDA261224C00220000",
           "last_trade": "2026-12-01 20:57:56+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.531357+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.487936+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5642,7 +5662,7 @@
           "break_even": 109.78,
           "symbol": "NVDA261218P00110000",
           "last_trade": "2026-12-01 20:57:47+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.470141+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.377342+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5663,7 +5683,7 @@
           "break_even": 109.69,
           "symbol": "NVDA261224P00110000",
           "last_trade": "2026-12-01 20:49:08+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.533098+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.488990+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5684,7 +5704,7 @@
           "break_even": 215.3,
           "symbol": "NVDA261224C00215000",
           "last_trade": "2026-12-01 20:56:59+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.531277+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.487875+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5705,7 +5725,7 @@
           "break_even": 230.1,
           "symbol": "NVDA261218C00230000",
           "last_trade": "2026-12-01 20:56:59+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.456653+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.368918+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5726,7 +5746,7 @@
           "break_even": 245.09,
           "symbol": "NVDA261224C00245000",
           "last_trade": "2026-12-01 20:41:41+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.531657+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.488102+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5747,7 +5767,7 @@
           "break_even": 112.74,
           "symbol": "NVDA261218P00113000",
           "last_trade": "2026-12-01 20:36:30+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.470327+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.377461+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5768,7 +5788,7 @@
           "break_even": 230.16,
           "symbol": "NVDA261224C00230000",
           "last_trade": "2026-12-01 20:57:39+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.531477+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.488009+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5789,7 +5809,7 @@
           "break_even": 110.77,
           "symbol": "NVDA261218P00111000",
           "last_trade": "2026-12-01 18:15:43+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.470212+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.377386+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -5865,17 +5885,6 @@
           "title": "Why AMD Stock Is Up Today",
           "published": "Tue, 01 Dec 2026 18:35:01 +0000",
           "url": "https://www.fool.com/investing/2026/12/01/why-amd-stock-is-up-today/?.tsrc=rss",
-          "source": "News AMD",
-          "feed": "News AMD",
-          "ticker": "AMD",
-          "verification": "Headline only; verify publisher",
-          "direction": "neutral",
-          "reason": "Headline heuristic; relevance and impact require original-source review"
-        },
-        {
-          "title": "AMD's Waymo Deal Is Bigger Than It Looks",
-          "published": "Tue, 01 Dec 2026 18:27:12 +0000",
-          "url": "https://www.fool.com/investing/2026/12/01/amd-s-waymo-deal-is-a-bigger-than-it-looks/?.tsrc=rss",
           "source": "News AMD",
           "feed": "News AMD",
           "ticker": "AMD",
@@ -6020,7 +6029,7 @@
           "break_even": 35.11,
           "symbol": "SMCI261218C00035000",
           "last_trade": "2026-12-01 20:58:23+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.748778+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.960693+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -6041,7 +6050,7 @@
           "break_even": 33.2,
           "symbol": "SMCI261218C00033000",
           "last_trade": "2026-12-01 20:42:12+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.748633+00:00",
+          "retrieved_at": "2026-12-01T22:48:33.960611+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -6058,6 +6067,17 @@
     },
     "INTC": {
       "news": [
+        {
+          "title": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
+          "published": "Tue, 01 Dec 2026 22:18:00 +0000",
+          "url": "https://www.tikr.com/blog/intel-soars-6-as-chip-stocks-rebound-from-november-rout-and-trump-eyes-nvidia-stake?ref=yahoofinance&tlnk=yf-261201-wrw2m558&.tsrc=rss",
+          "source": "News INTC",
+          "feed": "News INTC",
+          "ticker": "INTC",
+          "verification": "Headline only; verify publisher",
+          "direction": "neutral",
+          "reason": "Headline heuristic; relevance and impact require original-source review"
+        },
         {
           "title": "President Trump eyes Nvidia next after landing a massive stake in Intel",
           "published": "Tue, 01 Dec 2026 16:22:59 +0000",
@@ -6107,7 +6127,7 @@
           "break_even": 77.93,
           "symbol": "INTC261218C00077500",
           "last_trade": "2026-12-01 20:59:48+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.801888+00:00",
+          "retrieved_at": "2026-12-01T22:48:34.150198+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -6128,7 +6148,7 @@
           "break_even": 80.29,
           "symbol": "INTC261218C00080000",
           "last_trade": "2026-12-01 20:59:27+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.801971+00:00",
+          "retrieved_at": "2026-12-01T22:48:34.150252+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -6149,7 +6169,7 @@
           "break_even": 49.57,
           "symbol": "INTC261218P00050000",
           "last_trade": "2026-12-01 20:59:04+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.804541+00:00",
+          "retrieved_at": "2026-12-01T22:48:34.151863+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -6170,7 +6190,7 @@
           "break_even": 85.24,
           "symbol": "INTC261224C00085000",
           "last_trade": "2026-12-01 20:58:33+00:00",
-          "retrieved_at": "2026-12-01T22:28:27.853402+00:00",
+          "retrieved_at": "2026-12-01T22:48:34.258314+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -6187,6 +6207,17 @@
     },
     "INFQ": {
       "news": [
+        {
+          "title": "Why Infleqtion Stock Soared 10.7% Today",
+          "published": "Tue, 01 Dec 2026 22:16:52 +0000",
+          "url": "https://www.fool.com/investing/2026/12/01/why-infleqtion-stock-soared-10-7-today/?.tsrc=rss",
+          "source": "News INFQ",
+          "feed": "News INFQ",
+          "ticker": "INFQ",
+          "verification": "Headline only; verify publisher",
+          "direction": "neutral",
+          "reason": "Headline heuristic; relevance and impact require original-source review"
+        },
         {
           "title": "Infleqtion gains 14% on expanded Nvidia quantum-GPU research collaboration",
           "published": "Tue, 01 Dec 2026 14:00:43 +0000",
@@ -6333,7 +6364,7 @@
           "break_even": 3.24,
           "symbol": "SOUN261218C00003000",
           "last_trade": "2026-12-01 20:59:15+00:00",
-          "retrieved_at": "2026-12-01T22:28:28.118470+00:00",
+          "retrieved_at": "2026-12-01T22:48:34.831207+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -6354,7 +6385,7 @@
           "break_even": 3.6,
           "symbol": "SOUN261224C00003500",
           "last_trade": "2026-12-01 20:56:39+00:00",
-          "retrieved_at": "2026-12-01T22:28:28.163495+00:00",
+          "retrieved_at": "2026-12-01T22:48:34.931642+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -6486,7 +6517,7 @@
           "break_even": 7.61,
           "symbol": "QBTS261218P00008000",
           "last_trade": "2026-12-01 20:52:22+00:00",
-          "retrieved_at": "2026-12-01T22:28:28.421792+00:00",
+          "retrieved_at": "2026-12-01T22:48:35.648056+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -6728,7 +6759,7 @@
           "break_even": 35.36,
           "symbol": "IONQ261218C00035000",
           "last_trade": "2026-12-01 20:58:33+00:00",
-          "retrieved_at": "2026-12-01T22:28:28.716038+00:00",
+          "retrieved_at": "2026-12-01T22:48:36.299456+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -6749,7 +6780,7 @@
           "break_even": 22.1,
           "symbol": "IONQ261218P00022500",
           "last_trade": "2026-12-01 20:58:30+00:00",
-          "retrieved_at": "2026-12-01T22:28:28.717984+00:00",
+          "retrieved_at": "2026-12-01T22:48:36.300678+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -6968,7 +6999,7 @@
           "break_even": 0.85,
           "symbol": "CHPT270115C00000500",
           "last_trade": "2025-07-25 19:56:54+00:00",
-          "retrieved_at": "2026-12-01T22:28:29.411124+00:00",
+          "retrieved_at": "2026-12-01T22:48:38.025839+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -6989,7 +7020,7 @@
           "break_even": 1.67,
           "symbol": "CHPT270115C00001500",
           "last_trade": "2025-07-25 19:10:59+00:00",
-          "retrieved_at": "2026-12-01T22:28:29.411263+00:00",
+          "retrieved_at": "2026-12-01T22:48:38.025939+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7253,7 +7284,7 @@
           "break_even": 4.33,
           "symbol": "SMR261224C00004000",
           "last_trade": "2026-12-01 20:05:19+00:00",
-          "retrieved_at": "2026-12-01T22:28:29.884734+00:00",
+          "retrieved_at": "2026-12-01T22:48:39.311413+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7274,7 +7305,7 @@
           "break_even": 4.65,
           "symbol": "SMR261224C00004500",
           "last_trade": "2026-12-01 20:58:25+00:00",
-          "retrieved_at": "2026-12-01T22:28:29.884816+00:00",
+          "retrieved_at": "2026-12-01T22:48:39.311468+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7295,7 +7326,7 @@
           "break_even": 3.55,
           "symbol": "SMR261224P00004000",
           "last_trade": "2026-12-01 20:52:02+00:00",
-          "retrieved_at": "2026-12-01T22:28:29.885777+00:00",
+          "retrieved_at": "2026-12-01T22:48:39.312077+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7673,7 +7704,7 @@
           "break_even": 2.77,
           "symbol": "NIO261218C00002500",
           "last_trade": "2026-12-01 20:50:06+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.215284+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.003759+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7750,7 +7781,7 @@
           "break_even": 4.47,
           "symbol": "BULL261224C00004000",
           "last_trade": "2026-12-01 16:11:01+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.431820+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.730027+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7838,7 +7869,7 @@
           "break_even": 14.87,
           "symbol": "SOFI261218C00014500",
           "last_trade": "2026-12-01 20:59:34+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.489383+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.609430+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7859,7 +7890,7 @@
           "break_even": 13.03,
           "symbol": "SOFI261218P00013500",
           "last_trade": "2026-12-01 20:58:37+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.491775+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.610935+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7880,7 +7911,7 @@
           "break_even": 15.23,
           "symbol": "SOFI261218C00015000",
           "last_trade": "2026-12-01 20:58:37+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.489461+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.609487+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7901,7 +7932,7 @@
           "break_even": 12.64,
           "symbol": "SOFI261224P00013000",
           "last_trade": "2026-12-01 20:56:45+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.536467+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.709191+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7922,7 +7953,7 @@
           "break_even": 12.7,
           "symbol": "SOFI261218P00013000",
           "last_trade": "2026-12-01 20:42:41+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.491700+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.610892+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7943,7 +7974,7 @@
           "break_even": 15.3,
           "symbol": "SOFI261224C00015000",
           "last_trade": "2026-12-01 20:58:29+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.534880+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.708203+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7964,7 +7995,7 @@
           "break_even": 15.64,
           "symbol": "SOFI261218C00015500",
           "last_trade": "2026-12-01 20:52:34+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.489544+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.609532+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -7985,7 +8016,7 @@
           "break_even": 16.12,
           "symbol": "SOFI261224C00016000",
           "last_trade": "2026-12-01 20:55:43+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.535031+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.708291+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -8006,7 +8037,7 @@
           "break_even": 14.97,
           "symbol": "SOFI261224C00014500",
           "last_trade": "2026-12-01 20:52:42+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.534800+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.708143+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -8027,7 +8058,7 @@
           "break_even": 11.89,
           "symbol": "SOFI261218P00012000",
           "last_trade": "2026-12-01 20:56:18+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.491560+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.610817+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -8048,7 +8079,7 @@
           "break_even": 15.69,
           "symbol": "SOFI261224C00015500",
           "last_trade": "2026-12-01 20:56:09+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.534957+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.708248+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -8069,7 +8100,7 @@
           "break_even": 16.08,
           "symbol": "SOFI261218C00016000",
           "last_trade": "2026-12-01 20:36:10+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.489618+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.609575+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -8090,7 +8121,7 @@
           "break_even": 12.27,
           "symbol": "SOFI261224P00012500",
           "last_trade": "2026-12-01 20:37:53+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.536389+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.709145+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -8310,7 +8341,7 @@
           "break_even": 44.55,
           "symbol": "RKLB261218P00045000",
           "last_trade": "2026-12-01 20:58:49+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.698800+00:00",
+          "retrieved_at": "2026-12-01T22:48:41.521419+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -8793,7 +8824,7 @@
           "break_even": 3.24,
           "symbol": "SOUN261218C00003000",
           "last_trade": "2026-12-01 20:59:15+00:00",
-          "retrieved_at": "2026-12-01T22:28:28.118470+00:00",
+          "retrieved_at": "2026-12-01T22:48:34.831207+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -9026,7 +9057,7 @@
           "break_even": 7.61,
           "symbol": "QBTS261218P00008000",
           "last_trade": "2026-12-01 20:52:22+00:00",
-          "retrieved_at": "2026-12-01T22:28:28.421792+00:00",
+          "retrieved_at": "2026-12-01T22:48:35.648056+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -9604,67 +9635,12 @@
         "technical": 5,
         "volume": 2,
         "catalyst": 3,
-        "options": 5,
+        "options": null,
         "fundamentals": 2
       },
-      "discovery_score": 17,
-      "research_coverage": 100,
-      "research_contracts": [
-        {
-          "type": "CALL",
-          "expiry": "2027-01-15",
-          "strike": 0.5,
-          "bid": 0.32,
-          "ask": 0.35,
-          "oi": 7969,
-          "volume": 70,
-          "iv": 1.0000000000000003e-05,
-          "cost": 35.0,
-          "break_even": 0.85,
-          "symbol": "CHPT270115C00000500",
-          "last_trade": "2025-07-25 19:56:54+00:00",
-          "retrieved_at": "2026-12-01T22:28:29.411124+00:00",
-          "quote_time": null,
-          "delta": null,
-          "theta": null,
-          "verified": false,
-          "source_url": "https://finance.yahoo.com/quote/CHPT/options/",
-          "reason": "Bid/ask timestamp and Greeks unavailable; research only",
-          "required_move": -91.12,
-          "estimated_delta": 1.0,
-          "estimated_theta": -0.0001,
-          "spread_pct": 8.96,
-          "days": 45,
-          "rank": 35.98
-        },
-        {
-          "type": "CALL",
-          "expiry": "2027-01-15",
-          "strike": 1.5,
-          "bid": 0.15,
-          "ask": 0.17,
-          "oi": 7133,
-          "volume": 90,
-          "iv": 1.0000000000000003e-05,
-          "cost": 17.0,
-          "break_even": 1.67,
-          "symbol": "CHPT270115C00001500",
-          "last_trade": "2025-07-25 19:10:59+00:00",
-          "retrieved_at": "2026-12-01T22:28:29.411263+00:00",
-          "quote_time": null,
-          "delta": null,
-          "theta": null,
-          "verified": false,
-          "source_url": "https://finance.yahoo.com/quote/CHPT/options/",
-          "reason": "Bid/ask timestamp and Greeks unavailable; research only",
-          "required_move": -82.55,
-          "estimated_delta": 1.0,
-          "estimated_theta": -0.0002,
-          "spread_pct": 12.5,
-          "days": 45,
-          "rank": 34.28
-        }
-      ],
+      "discovery_score": 12,
+      "research_coverage": 90,
+      "research_contracts": [],
       "research_news": [],
       "research_events": [
         {
@@ -9936,7 +9912,7 @@
           "break_even": 4.33,
           "symbol": "SMR261224C00004000",
           "last_trade": "2026-12-01 20:05:19+00:00",
-          "retrieved_at": "2026-12-01T22:28:29.884734+00:00",
+          "retrieved_at": "2026-12-01T22:48:39.311413+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10005,7 +9981,7 @@
           "break_even": 3.55,
           "symbol": "SMR261224P00004000",
           "last_trade": "2026-12-01 20:52:02+00:00",
-          "retrieved_at": "2026-12-01T22:28:29.885777+00:00",
+          "retrieved_at": "2026-12-01T22:48:39.312077+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10238,7 +10214,7 @@
           "break_even": 2.77,
           "symbol": "NIO261218C00002500",
           "last_trade": "2026-12-01 20:50:06+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.215284+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.003759+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10360,7 +10336,7 @@
           "break_even": 4.47,
           "symbol": "BULL261224C00004000",
           "last_trade": "2026-12-01 16:11:01+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.431820+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.730027+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10470,7 +10446,7 @@
           "break_even": 14.87,
           "symbol": "SOFI261218C00014500",
           "last_trade": "2026-12-01 20:59:34+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.489383+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.609430+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10497,7 +10473,7 @@
           "break_even": 15.23,
           "symbol": "SOFI261218C00015000",
           "last_trade": "2026-12-01 20:58:37+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.489461+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.609487+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10524,7 +10500,7 @@
           "break_even": 15.3,
           "symbol": "SOFI261224C00015000",
           "last_trade": "2026-12-01 20:58:29+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.534880+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.708203+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10593,7 +10569,7 @@
           "break_even": 12.7,
           "symbol": "SOFI261218P00013000",
           "last_trade": "2026-12-01 20:42:41+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.491700+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.610892+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10620,7 +10596,7 @@
           "break_even": 13.03,
           "symbol": "SOFI261218P00013500",
           "last_trade": "2026-12-01 20:58:37+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.491775+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.610935+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
@@ -10647,7 +10623,7 @@
           "break_even": 12.64,
           "symbol": "SOFI261224P00013000",
           "last_trade": "2026-12-01 20:56:45+00:00",
-          "retrieved_at": "2026-12-01T22:28:30.536467+00:00",
+          "retrieved_at": "2026-12-01T22:48:40.709191+00:00",
           "quote_time": null,
           "delta": null,
           "theta": null,
