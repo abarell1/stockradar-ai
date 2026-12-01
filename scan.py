@@ -30,7 +30,9 @@ def quote(t):
         # Exclude current session from indicators to avoid partial daily volume comparisons.
         from zoneinfo import ZoneInfo
         local=NOW.astimezone(ZoneInfo('America/New_York')); last=datetime.fromtimestamp(rows[-1][0],timezone.utc).astimezone(ZoneInfo('America/New_York'))
-        partial=last.date()==local.date() and local.hour<16
+        from evidence_engine import session
+        live, completed=session(NOW)
+        partial=completed is None or last.date()>completed
         ind=indicators(c[:-1] if partial else c,v[:-1] if partial else v)
         price=m.get('regularMarketPrice'); ts=m.get('regularMarketTime'); assert isinstance(price,(float,int)) and price>0 and ts
         # Previous completed close relative to quote session, not chart range start.
@@ -77,8 +79,19 @@ if __name__=='__main__':
     except (OSError,ValueError): evidence={}
     from intelligence import collect_all
     data['discovery']=collect_all(quotes,results,sources,datetime.now(timezone.utc))
-    data['universe']=universe_status; data['version']='1.6'; data['signals']=[a for q in quotes for a in assess(q,evidence,datetime.now(timezone.utc))]; data['qualified_alerts']=sum(a['qualified'] for a in data['signals']); data['options_available']=any(a['contracts'] for a in data['signals']); data['mode']='Automated discovery; qualification requires verified evidence'
+    data['universe']=universe_status; data['version']='1.7'; data['signals']=[a for q in quotes for a in assess(q,evidence,datetime.now(timezone.utc))]; data['qualified_alerts']=sum(a['qualified'] for a in data['signals']); data['options_available']=any(a['contracts'] for a in data['signals']); data['mode']='Automated discovery; qualification requires verified evidence'
     for a in data['signals']:
         from decision import enrich
         enrich(next(q for q in quotes if q['ticker']==a['ticker']),data['discovery'].get(a['ticker'],{}),a,datetime.now(timezone.utc))
+    from evidence_engine import session, integrate
+    market=session(datetime.now(timezone.utc))
+    for a in data['signals']:
+        integrate(next(q for q in quotes if q['ticker']==a['ticker']),a,datetime.now(timezone.utc),market)
+    data['qualified_alerts']=sum(a['qualified'] for a in data['signals'])
+    data['options_available']=any(a['contracts'] for a in data['signals'])
+    data['mode']='Regular session' if market[0] else 'Closed / next-session research'
+    print('V1.7 |',data['mode'],'| universe',universe_status)
+    print('Sources:',{k:v['status'] for k,v in sources.items() if not k.startswith('News ')})
+    for t,d in data['discovery'].items():print(t,'news',len(d['news']),'events',len(d['events']),'contracts',len(d['contracts']),'errors',d['errors'])
+    print('Provider coverage:',sum(a['provider_coverage']>0 for a in data['signals']),'of',len(data['signals']),'| qualified',data['qualified_alerts'])
     path.parent.mkdir(exist_ok=True);path.write_text(json.dumps(data,indent=2,allow_nan=False));print('Quote successes:',count,'of',len(quotes),'|',status)

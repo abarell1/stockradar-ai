@@ -11,7 +11,7 @@ def assess(q, evidence, now):
         except (KeyError,ValueError,TypeError): valid=False
         if valid and all(i.get(k) is not None for k in ('rsi','macd','signal','sma20','sma50','sma200')):
             parts['technical']=5*sum([50<=i['rsi']<=70 if bull else 30<=i['rsi']<=50,i['macd']>i['signal'] if bull else i['macd']<i['signal'],p>i['sma20']>i['sma50'] if bull else p<i['sma20']<i['sma50'],p>i['sma200'] if bull else p<i['sma200']])
-        if valid and i.get('relative_volume') is not None: parts['volume']=min(15,round(max(0,i['relative_volume']-1)*10))
+        if valid and i.get('relative_volume') is not None and q.get('change_pct') is not None: parts['volume']=min(15,round(max(0,i['relative_volume']-1)*10)) if q['change_pct']*(1 if bull else -1)>0 else 0
         # External evidence is deliberately not inferred from RSS headlines.
         reviewed=evidence.get(q['ticker'],{}).get(direction,{})
         for k,cap in [('news',30),('catalyst',15),('fundamentals',10)]:
@@ -26,7 +26,7 @@ def assess(q, evidence, now):
             try:
                 age=(now-datetime.fromisoformat(c['quote_time'])).total_seconds(); days=(datetime.fromisoformat(c['expiry']).date()-now.date()).days
                 b,a,k,delta,theta,iv=[float(c[x]) for x in ('bid','ask','strike','delta','theta','iv')]; mid=(a+b)/2
-                if not (valid and c.get('verified') is True and c.get('source_url','').startswith('https://') and c.get('type')==direction and c.get('multiplier')==100 and 0<=age<=900 and 14<=days<=45 and 0<b<=a<=.5 and (a-b)/mid<=.15 and c['oi']>=100 and c['volume']>=20 and .3<=abs(delta)<=.65 and (delta>0)==bull and k>0 and iv>0 and math.isfinite(theta)):continue
+                if not (valid and c.get('verified') is True and c.get('source_url','').startswith('https://') and c.get('type')==direction and c.get('multiplier')==100 and 0<=age<=900 and 14<=days<=45 and 0<b<=a<=.5 and a>=.25 and (a-b)/mid<=.15 and c['oi']>=100 and c['volume']>=20 and .3<=abs(delta)<=.65 and (delta>0)==bull and k>0 and iv>0 and math.isfinite(theta)):continue
                 contracts.append(dict(c,cost=round(a*100,2),break_even=round(k+a if bull else k-a,2),max_loss=round(a*100,2),target1=round(a*1.5,2),target2=round(a*2,2),risk_exit=round(a*.65,2)))
             except (KeyError,ValueError,TypeError,ZeroDivisionError):continue
         if contracts:parts['options']=10

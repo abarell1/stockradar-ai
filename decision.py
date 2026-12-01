@@ -5,9 +5,9 @@ ALIASES={'NVDA':'Nvidia','AMD':'Advanced Micro Devices','SMCI':'Super Micro','IN
 def classify(t,h):
     title=h['title']; alias=ALIASES.get(t,t)
     if not re.search(r'(?<!\w)(?:'+re.escape(alias)+'|'+re.escape(t)+r')(?!\w)',title,re.I):return None
-    pos=re.search(r'\b(approv(?:al|ed)|raises guidance|beats estimates|wins contract|buyback|expand(?:s|ed)? collaboration|partnership|awarded contract|acquisition|insider purchase|positive trial results|upgraded)\b',title,re.I)
+    pos=re.search(r'\b(approv(?:al|ed)|raises guidance|beats estimates|wins contract|buyback|expand(?:s|ed)? collaboration|partnership|multiyear.{0,35}deal|chip deal|begins high.volume production|launches|unveiled|awarded contract|acquisition|insider purchase|positive trial results|upgraded)\b',title,re.I)
     neg=re.search(r'\b(rejection|rejected|cuts guidance|misses estimates|offering|bankruptcy|downgrade|clinical hold|negative trial results|dilution)\b',title,re.I)
-    return dict(h,impact=10 if re.search(r'FDA|guidance|acquisition|bankruptcy|clinical hold',title,re.I) else 5,direction='CALL' if pos and not neg else 'PUT' if neg and not pos else 'neutral',reason='Headline heuristic; relevance and impact require original-source review')
+    return dict(h,impact=10 if re.search(r'FDA|guidance|acquisition|bankruptcy|clinical hold',title,re.I) else 5,direction='CALL' if pos and not neg and not re.search(r'\b(could|may|rumor|reportedly|considers|eyes)\b',title,re.I) else 'PUT' if neg and not pos else 'neutral',reason='Headline heuristic; relevance and impact require original-source review')
 def enrich(q,d,a,now):
     p=q.get('price'); bull=a['direction']=='CALL'; direction=a['direction']; parts=dict(a['components']); i=q.get('indicators',{})
     # Completed-session research remains visible after market close; never fresh qualification.
@@ -15,7 +15,7 @@ def enrich(q,d,a,now):
         parts['technical']=5*sum([50<=i['rsi']<=70 if bull else 30<=i['rsi']<=50,i['macd']>i['signal'] if bull else i['macd']<i['signal'],p>i['sma20']>i['sma50'] if bull else p<i['sma20']<i['sma50'],p>i['sma200'] if bull else p<i['sma200']])
         if i.get('relative_volume') is not None:parts['volume']=min(15,round(max(0,i['relative_volume']-1)*10)) if (q.get('change_pct') or 0)*(1 if bull else -1)>0 else 0
     news=d.get('news',[]); matches=[h for h in news if h['direction']==direction]; opposite=[h for h in news if h['direction'] in ('CALL','PUT') and h['direction']!=direction]
-    if parts['news'] is None and news:parts['news']=max(0,min(30,sum(h.get('impact',5) for h in {h['title']:h for h in matches}.values())-sum(h.get('impact',5) for h in {h['title']:h for h in opposite}.values())))
+    if parts['news'] is None and news:parts['news']=max(0,min(30,max((h.get('impact',5) for h in matches),default=0)-max((h.get('impact',5) for h in opposite),default=0))) # avoid stacking duplicate coverage
     if parts['catalyst'] is None and d.get('events'):parts['catalyst']=min(15,max(3 if not e.get('verified') else min(15,e.get('impact',5)) for e in d['events'])) # timing only, not directional evidence
     f=d.get('fundamentals',{}); keys=('totalCash','totalDebt','revenueGrowth','profitMargins')
     if parts['fundamentals'] is None and all(k in f for k in keys):parts['fundamentals']=sum(w for w,x in zip((4,3,3),(f['totalCash']>=f['totalDebt'],f['revenueGrowth']>0,f['profitMargins']>0)) if x==bull)
