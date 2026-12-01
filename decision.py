@@ -5,9 +5,9 @@ ALIASES={'NVDA':'Nvidia','AMD':'Advanced Micro Devices','SMCI':'Super Micro','IN
 def classify(t,h):
     title=h['title']; alias=ALIASES.get(t,t)
     if not re.search(r'(?<!\w)(?:'+re.escape(alias)+'|'+re.escape(t)+r')(?!\w)',title,re.I):return None
-    pos=re.search(r'\b(approv(?:al|ed)|raises guidance|beats estimates|wins contract|buyback|expand(?:s|ed)? collaboration|partnership|awarded contract)\b',title,re.I)
-    neg=re.search(r'\b(rejection|rejected|cuts guidance|misses estimates|offering|bankruptcy|downgrade|clinical hold)\b',title,re.I)
-    return dict(h,direction='CALL' if pos and not neg else 'PUT' if neg and not pos else 'neutral',reason='Headline heuristic; relevance and impact require original-source review')
+    pos=re.search(r'\b(approv(?:al|ed)|raises guidance|beats estimates|wins contract|buyback|expand(?:s|ed)? collaboration|partnership|awarded contract|acquisition|insider purchase|positive trial results|upgraded)\b',title,re.I)
+    neg=re.search(r'\b(rejection|rejected|cuts guidance|misses estimates|offering|bankruptcy|downgrade|clinical hold|negative trial results|dilution)\b',title,re.I)
+    return dict(h,impact=10 if re.search(r'FDA|guidance|acquisition|bankruptcy|clinical hold',title,re.I) else 5,direction='CALL' if pos and not neg else 'PUT' if neg and not pos else 'neutral',reason='Headline heuristic; relevance and impact require original-source review')
 def enrich(q,d,a,now):
     p=q.get('price'); bull=a['direction']=='CALL'; direction=a['direction']; parts=dict(a['components']); i=q.get('indicators',{})
     # Completed-session research remains visible after market close; never fresh qualification.
@@ -15,10 +15,10 @@ def enrich(q,d,a,now):
         parts['technical']=5*sum([50<=i['rsi']<=70 if bull else 30<=i['rsi']<=50,i['macd']>i['signal'] if bull else i['macd']<i['signal'],p>i['sma20']>i['sma50'] if bull else p<i['sma20']<i['sma50'],p>i['sma200'] if bull else p<i['sma200']])
         if i.get('relative_volume') is not None:parts['volume']=min(15,round(max(0,i['relative_volume']-1)*10)) if (q.get('change_pct') or 0)*(1 if bull else -1)>0 else 0
     news=d.get('news',[]); matches=[h for h in news if h['direction']==direction]; opposite=[h for h in news if h['direction'] in ('CALL','PUT') and h['direction']!=direction]
-    if parts['news'] is None and news:parts['news']=max(0,min(15,5*(len({h['title'] for h in matches})-len({h['title'] for h in opposite}))))
-    if parts['catalyst'] is None and d.get('events'):parts['catalyst']=3 # timing only, not directional evidence
+    if parts['news'] is None and news:parts['news']=max(0,min(30,sum(h.get('impact',5) for h in {h['title']:h for h in matches}.values())-sum(h.get('impact',5) for h in {h['title']:h for h in opposite}.values())))
+    if parts['catalyst'] is None and d.get('events'):parts['catalyst']=min(15,max(3 if not e.get('verified') else min(15,e.get('impact',5)) for e in d['events'])) # timing only, not directional evidence
     f=d.get('fundamentals',{}); keys=('totalCash','totalDebt','revenueGrowth','profitMargins')
-    if parts['fundamentals'] is None and all(k in f for k in keys):parts['fundamentals']=2*sum(x==bull for x in (f['totalCash']>=f['totalDebt'],f['revenueGrowth']>0,f['profitMargins']>0))
+    if parts['fundamentals'] is None and all(k in f for k in keys):parts['fundamentals']=sum(w for w,x in zip((4,3,3),(f['totalCash']>=f['totalDebt'],f['revenueGrowth']>0,f['profitMargins']>0)) if x==bull)
     contracts=[]
     if p and q.get('status')=='success':
         for c in d.get('contracts',[]):
@@ -26,7 +26,7 @@ def enrich(q,d,a,now):
             days=(datetime.fromisoformat(c['expiry']).date()-now.date()).days
             if days<=0:continue
             move=(c['break_even']/p-1)*100*(1 if bull else -1); otm=max(0,(c['strike']/p-1)*(1 if bull else -1)); spread=(c['ask']-c['bid'])/((c['ask']+c['bid'])/2)
-            if otm>.12 or move>15:continue
+            if otm>.12 or move>15 or move< -20 or c['cost']<25:continue
             # Reject gross intrinsic-value inconsistencies; adjusted deliverables still require independent verification.
             intrinsic=max(0,(p-c['strike'])*(1 if bull else -1))
             if c['ask']+max(.05,.02*p)<intrinsic:continue
@@ -35,7 +35,8 @@ def enrich(q,d,a,now):
             if abs(delta)<.20:continue
             contracts.append(dict(c,required_move=round(move,2),estimated_delta=round(delta,3),estimated_theta=round(theta,4),spread_pct=round(spread*100,2),days=days,rank=round(abs(delta)*30+min(c['oi']/1000,10)+min(c['volume']/100,10)-spread*30-max(0,move),2)))
     contracts.sort(key=lambda c:c['rank'],reverse=True)
-    if parts['options'] is None and contracts:parts['options']=5
+    if parts['options'] is None and contracts:
+        c=contracts[0]; parts['options']=sum((3 if c['spread_pct']<=5 else 2 if c['spread_pct']<=10 else 1, 2 if c['oi']>=1000 else 1, 2 if c['volume']>=200 else 1, 2 if abs(c['estimated_delta'])>=.45 else 1, 1 if c['required_move']<=5 else 0))
     a.update(discovery_components=parts,discovery_score=sum(v for v in parts.values() if v is not None),research_coverage=sum(cap for k,cap in zip(parts,(30,20,15,15,10,10)) if parts[k] is not None),research_contracts=contracts[:3],research_news=matches[:3],research_events=d.get('events',[]),research_label='Bullish research' if bull else 'Bearish research')
     if p and q.get('status')=='success':
         risk=p*.04; sign=1 if bull else -1;a['scenario']={'entry':round(p,2),'exit':round(p-sign*risk,2),'target1':round(p+sign*2*risk,2),'target2':round(p+sign*3*risk,2),'method':'Illustrative 4% risk / 2R and 3R, not technical levels or forecasts'}

@@ -53,11 +53,14 @@ def collect(name,url,ticker=None):
     except Exception as e:
         items=old.get('results',{}).get(name,[]);return name,items,{'status':'unavailable','error':str(e),'cached':bool(items),'last_success':old.get('sources',{}).get(name,{}).get('last_success')}
 if __name__=='__main__':
+    from market_discovery import universe
+    core=TICKERS[:]; TICKERS, universe_status=universe(get,core,NOW)
     jobs=[('FDA','https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml',None),('SEC EDGAR','https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&owner=include&count=100&output=atom',None)]
     for t in TICKERS:jobs.append(('News '+t,'https://feeds.finance.yahoo.com/rss/2.0/headline?s='+t+'&region=US&lang=en-US',t))
     with ThreadPoolExecutor(max_workers=3) as pool:
         for name,items,status in pool.map(lambda j:collect(*j),jobs):results[name]=items;sources[name]=status
         quotes=list(pool.map(quote,TICKERS))
+    quotes=[q for q in quotes if q['ticker'] in core or (q.get('currency')=='USD' and 1<= (q.get('price') or 0)<=50)]
     # Partial technical score only: missing components remain null, not zero evidence.
     for q in quotes:
         if q['status']!='success' or q.get('currency')!='USD':continue
@@ -74,7 +77,7 @@ if __name__=='__main__':
     except (OSError,ValueError): evidence={}
     from intelligence import collect_all
     data['discovery']=collect_all(quotes,results,sources,datetime.now(timezone.utc))
-    data['version']='1.5'; data['signals']=[a for q in quotes for a in assess(q,evidence,datetime.now(timezone.utc))]; data['qualified_alerts']=sum(a['qualified'] for a in data['signals']); data['options_available']=any(a['contracts'] for a in data['signals']); data['mode']='Automated discovery; qualification requires verified evidence'
+    data['universe']=universe_status; data['version']='1.6'; data['signals']=[a for q in quotes for a in assess(q,evidence,datetime.now(timezone.utc))]; data['qualified_alerts']=sum(a['qualified'] for a in data['signals']); data['options_available']=any(a['contracts'] for a in data['signals']); data['mode']='Automated discovery; qualification requires verified evidence'
     for a in data['signals']:
         from decision import enrich
         enrich(next(q for q in quotes if q['ticker']==a['ticker']),data['discovery'].get(a['ticker'],{}),a,datetime.now(timezone.utc))

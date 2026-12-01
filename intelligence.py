@@ -10,7 +10,9 @@ def discover(t, headlines, now):
     obj=yf.Ticker(t); result={'news':[], 'events':[], 'fundamentals':{}, 'contracts':[], 'errors':{}}
     for h in headlines:
         try:
-            dt=parsedate_to_datetime(h['published']); age=(now-dt).total_seconds()
+            try: dt=parsedate_to_datetime(h['published'])
+            except (ValueError,TypeError): dt=datetime.fromisoformat(h['published'].replace('Z','+00:00'))
+            age=(now-dt).total_seconds()
             if not 0<=age<=72*3600: continue
         except (ValueError,TypeError,KeyError): continue
         from decision import classify
@@ -49,6 +51,6 @@ def collect_all(quotes,results,sources,now):
     def one(q):
         t=q['ticker']
         if q.get('status')!='success':return t,{'errors':{'quote':'Unavailable'},'news':[],'events':[],'fundamentals':{},'contracts':[]}
-        try:return t,discover(t,results.get('News '+t,[]) if sources.get('News '+t,{}).get('status')=='success' else [],now)
+        try:return t,discover(t,[h for name in ('News '+t,'FDA','SEC EDGAR') if sources.get(name,{}).get('status')=='success' for h in results.get(name,[])],now)
         except Exception as e:return t,{'errors':{'discovery':str(e)},'news':[],'events':[],'fundamentals':{},'contracts':[]}
     with ThreadPoolExecutor(max_workers=2) as pool:return dict(pool.map(one,quotes))
