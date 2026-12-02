@@ -19,6 +19,8 @@ jobs:
           python-version: '3.12'
       - name: Install free data client
         run: python -m pip install yfinance==1.8.0 exchange-calendars
+      - name: Regression tests
+        run: python -m unittest test_stockradar
       - name: Scan watchlist
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
