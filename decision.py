@@ -14,7 +14,7 @@ def enrich(q,d,a,now):
     if q.get('status')=='success' and q.get('currency')=='USD' and p and all(i.get(k) is not None for k in ('rsi','macd','signal','sma20','sma50','sma200')):
         parts['technical']=5*sum([50<=i['rsi']<=70 if bull else 30<=i['rsi']<=50,i['macd']>i['signal'] if bull else i['macd']<i['signal'],p>i['sma20']>i['sma50'] if bull else p<i['sma20']<i['sma50'],p>i['sma200'] if bull else p<i['sma200']])
         if i.get('relative_volume') is not None:parts['volume']=min(15,round(max(0,i['relative_volume']-1)*10)) if (q.get('change_pct') or 0)*(1 if bull else -1)>0 else 0
-    news=d.get('news',[]); matches=[h for h in news if h['direction']==direction]; opposite=[h for h in news if h['direction'] in ('CALL','PUT') and h['direction']!=direction]
+    news=[h for h in (d.get('news') or []) if isinstance(h,dict)]; matches=[h for h in news if h.get('direction')==direction]; opposite=[h for h in news if h.get('direction') in ('CALL','PUT') and h.get('direction')!=direction]
     if parts['news'] is None and news:parts['news']=max(0,min(30,max((h.get('impact',5) for h in matches),default=0)-max((h.get('impact',5) for h in opposite),default=0))) # avoid stacking duplicate coverage
     if parts['catalyst'] is None and d.get('events'):parts['catalyst']=min(15,max(3 if not e.get('verified') else min(15,e.get('impact',5)) for e in d['events'])) # timing only, not directional evidence
     f=d.get('fundamentals',{}); keys=('totalCash','totalDebt','revenueGrowth','profitMargins')
