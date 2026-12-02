@@ -57,6 +57,10 @@ def collect(name,url,ticker=None):
 if __name__=='__main__':
     from market_discovery import universe
     core=TICKERS[:]; TICKERS, universe_status=universe(get,core,NOW)
+    from autonomous import primary, issuer_details, apply
+    primary_news, primary_health, ciks=primary(get,feed,NOW)
+    leads=sorted(primary_news,key=lambda t:any(h.get('primary') for h in primary_news[t]),reverse=True)[:16]
+    TICKERS=list(dict.fromkeys(core+leads+TICKERS))
     jobs=[('FDA','https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml',None),('SEC EDGAR','https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&owner=include&count=100&output=atom',None)]
     for t in TICKERS:jobs.append(('News '+t,'https://feeds.finance.yahoo.com/rss/2.0/headline?s='+t+'&region=US&lang=en-US',t))
     with ThreadPoolExecutor(max_workers=3) as pool:
@@ -79,7 +83,21 @@ if __name__=='__main__':
     except (OSError,ValueError): evidence={}
     from intelligence import collect_all
     data['discovery']=collect_all(quotes,results,sources,datetime.now(timezone.utc))
-    data['universe']=universe_status; data['version']='1.7'; data['signals']=[a for q in quotes for a in assess(q,evidence,datetime.now(timezone.utc))]; data['qualified_alerts']=sum(a['qualified'] for a in data['signals']); data['options_available']=any(a['contracts'] for a in data['signals']); data['mode']='Automated discovery; qualification requires verified evidence'
+    
+    sources.update(primary_health)
+    def official(q):
+        t=q['ticker']; return t,issuer_details(t,ciks.get(t),get,feed,NOW)
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        for t,(news,events,errors) in pool.map(official,quotes):
+            d=data['discovery'][t]; d['news'].extend(primary_news.get(t,[])+news); d['events'].extend(events); d['errors'].update(errors)
+    from broker import chain
+    if os.getenv('TRADIER_TOKEN'):
+        for t,d in data['discovery'].items():
+            d['broker_contracts']=[]
+            for exp in d.get('expiries_checked',[])[:1]:
+                try:d['broker_contracts'].extend(chain(t,exp,datetime.now(timezone.utc)))
+                except Exception as e:d['errors']['broker']=type(e).__name__
+    data['universe']=universe_status; data['version']='2.0'; data['signals']=[a for q in quotes for a in assess(q,evidence,datetime.now(timezone.utc))]; data['qualified_alerts']=sum(a['qualified'] for a in data['signals']); data['options_available']=any(a['contracts'] for a in data['signals']); data['mode']='Automated discovery; qualification requires verified evidence'
     for a in data['signals']:
         from decision import enrich
         enrich(next(q for q in quotes if q['ticker']==a['ticker']),data['discovery'].get(a['ticker'],{}),a,datetime.now(timezone.utc))
@@ -87,10 +105,12 @@ if __name__=='__main__':
     market=session(datetime.now(timezone.utc))
     for a in data['signals']:
         integrate(next(q for q in quotes if q['ticker']==a['ticker']),a,datetime.now(timezone.utc),market)
+    for a in data['signals']:
+        apply(next(q for q in quotes if q['ticker']==a['ticker']),a,data['discovery'].get(a['ticker'],{}),NOW,market)
     data['qualified_alerts']=sum(a['qualified'] for a in data['signals'])
     data['options_available']=any(a['contracts'] for a in data['signals'])
     data['mode']='Regular session' if market[0] else 'Closed / next-session research'
-    print('V1.7 |',data['mode'],'| universe',universe_status)
+    print('V2.0 |',data['mode'],'| universe',universe_status)
     print('Sources:',{k:v['status'] for k,v in sources.items() if not k.startswith('News ')})
     for t,d in data['discovery'].items():print(t,'news',len(d['news']),'events',len(d['events']),'contracts',len(d['contracts']),'errors',d['errors'])
     print('Provider coverage:',sum(a['provider_coverage']>0 for a in data['signals']),'of',len(data['signals']),'| qualified',data['qualified_alerts'])
