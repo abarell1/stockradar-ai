@@ -88,8 +88,8 @@ if __name__=='__main__':
     def official(q):
         t=q['ticker']; return t,issuer_details(t,ciks.get(t),get,feed,NOW)
     with ThreadPoolExecutor(max_workers=2) as pool:
-        for t,(news,events,errors) in pool.map(official,quotes):
-            d=data['discovery'][t]; d['news'].extend(primary_news.get(t,[])+news); d['events'].extend(events); d['errors'].update(errors)
+        for t,(news,events,errors,financial) in pool.map(official,quotes):
+            d=data['discovery'][t]; d['news'].extend(primary_news.get(t,[])+news); d['events'].extend(events); d['errors'].update(errors); d['sec_financials']=financial
     from broker import chain
     if os.getenv('TRADIER_TOKEN'):
         for t,d in data['discovery'].items():
@@ -106,7 +106,7 @@ if __name__=='__main__':
     for a in data['signals']:
         integrate(next(q for q in quotes if q['ticker']==a['ticker']),a,datetime.now(timezone.utc),market)
     for a in data['signals']:
-        apply(next(q for q in quotes if q['ticker']==a['ticker']),a,data['discovery'].get(a['ticker'],{}),NOW,market)
+        apply(next(q for q in quotes if q['ticker']==a['ticker']),a,data['discovery'].get(a['ticker'],{}),datetime.now(timezone.utc),market)
     data['qualified_alerts']=sum(a['qualified'] for a in data['signals'])
     data['options_available']=any(a['contracts'] for a in data['signals'])
     data['mode']='Regular session' if market[0] else 'Closed / next-session research'

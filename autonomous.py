@@ -18,11 +18,11 @@ def primary(get,feed,now):
     rows=run('SEC company directory',lambda:list(json.loads(get('https://www.sec.gov/files/company_tickers.json')).values()))
     for r in rows:
         t=r['ticker'];ciks[t]=str(r['cik_str']).zfill(10);name=norm(r['title']);name=re.sub(r'\b(inc|corp|corporation|ltd|limited|plc|co|holdings)\b','',name).strip();name=' '.join(name.split())
-        if len(name)>=6:names.setdefault(name,set()).add(t)
+        if len(name)>=3:names.setdefault(name,set()).add(t)
     for t,x in cfg.get('issuers',{}).items():
         for n in x.get('aliases',[]):names.setdefault(norm(n),set()).add(t)
     def match(s):
-        s=' '+norm(s)+' ';return {next(iter(ts)) for n,ts in names.items() if len(ts)==1 and ' '+n+' ' in s}
+        s=' '+norm(s)+' ';return {next(iter(ts)) for n,ts in names.items() if len(n)>=6 and len(ts)==1 and ' '+n+' ' in s}
     def add(t,h):out.setdefault(t,[]).append(h)
     broad=run('Broad news leads',lambda:feed('Broad news','https://news.google.com/rss/search?q='+urllib.parse.quote('(FDA approval OR wins contract OR acquisition OR earnings guidance OR stock offering) when:1d')+'&hl=en-US&gl=US&ceid=US:en'))
     for h in broad:
@@ -34,12 +34,19 @@ def primary(get,feed,now):
     date=(now-timedelta(days=7)).strftime('%Y%m%d')
     fda=run('FDA approval records',lambda:json.loads(get('https://api.fda.gov/drug/drugsfda.json?search='+urllib.parse.quote('submissions.submission_status_date:['+date+' TO '+now.strftime('%Y%m%d')+']')+'&limit=100'))['results'])
     for r in fda:
-        ts=match(r.get('sponsor_name',''))
+        sponsor=norm(r.get('sponsor_name','')); sponsor=' '.join(re.sub(r'\b(inc|corp|corporation|ltd|limited|plc|co|holdings)\b','',sponsor).split()); ts=names.get(sponsor,set()) or match(r.get('sponsor_name',''))
         if len(ts)!=1:continue
         for s in r.get('submissions',[]):
             if s.get('submission_status')!='AP' or s.get('submission_type')!='ORIG' or s.get('submission_status_date','')<date:continue
-            t=next(iter(ts)); app=r.get('application_number','');add(t,{'ticker':t,'title':'FDA original application approval: '+app+' — '+r.get('sponsor_name',''),'published':datetime.strptime(s['submission_status_date'],'%Y%m%d').replace(tzinfo=timezone.utc).isoformat(),'url':'https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo='+re.sub(r'\D','',app),'primary':True,'kind':'FDA approval','direction':'CALL','impact':20,'source':'FDA Drugs@FDA','reason':'Official approval; commercial materiality not established'})
+            t=next(iter(ts)); app=r.get('application_number','');add(t,{'ticker':t,'title':'FDA original application approval: '+app+' — '+r.get('sponsor_name',''),'published':datetime.strptime(s['submission_status_date'],'%Y%m%d').replace(tzinfo=timezone.utc).isoformat(),'url':'https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo='+re.sub(r'\D','',app),'primary':True,'kind':'FDA approval','direction':'CALL','impact':30,'source':'FDA Drugs@FDA','reason':'Official approval; commercial materiality not established'})
     return out,health,ciks
+
+def event_dates(title):
+    out=re.findall(r'\b20\d{2}-\d{2}-\d{2}\b',title)
+    for x in re.findall(r'\b(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2},? 20\d{2}\b',title,re.I):
+        try:out.append(datetime.strptime(x.replace(',',''),'%B %d %Y').date().isoformat())
+        except ValueError:pass
+    return out
 
 def issuer_details(t,cik,get,feed,now):
     cfg=read_config().get('issuers',{}).get(t,{});news=[];events=[];errors={}
@@ -61,11 +68,15 @@ def issuer_details(t,cik,get,feed,now):
     for h in news:
         if h.get('source')!='Configured issuer IR feed':continue
         if not re.search(r'conference|earnings|results|investor day',h['title'],re.I):continue
-        for day in re.findall(r'\b20\d{2}-\d{2}-\d{2}\b',h['title']):
+        for day in event_dates(h['title']):
             try:
-                if 0<=(datetime.fromisoformat(day).date()-now.date()).days<=30:events.append(dict(date=day,type=h['title'],url=h['url'],verified=True,impact=5))
+                if 0<=(datetime.fromisoformat(day).date()-now.date()).days<=30:events.append(dict(date=day,type=h['title'],url=h['url'],verified=True,impact=15 if re.search(r'earnings|results',h['title'],re.I) else 10))
             except ValueError:pass
-    return news,events,errors
+    from financials import fetch
+    financial=None
+    try:financial=fetch(cik,get,now)
+    except Exception as e:errors['SEC companyfacts']=str(e)
+    return news,events,errors,financial
 
 def apply(q,a,d,now,market):
     parts=a['components']; research=a['discovery_components']; validated=a.get('provider_validated_components',{}); provenance={}
@@ -74,9 +85,13 @@ def apply(q,a,d,now,market):
     hits=[h for h in d.get('news',[]) if h.get('primary') and h.get('kind')=='FDA approval' and h.get('direction')==a['direction']]
     if hits:
         parts['news']=max(h['impact'] for h in hits);research['news']=max(research.get('news') or 0,parts['news']);provenance['news']='Official FDA approval; impact is heuristic'
+    if d.get('sec_financials'):
+        from financials import score
+        parts['fundamentals']=score(d['sec_financials'],a['direction']);provenance['fundamentals']=d['sec_financials']
     if any(e.get('verified') for e in d.get('events',[])):
-        parts['catalyst']=max(parts.get('catalyst') or 0,5);research['catalyst']=max(research.get('catalyst') or 0,5);provenance['catalyst']='Official dated event; direction unknown'
+        parts['catalyst']=max(e.get('impact',5) for e in d['events'] if e.get('verified'));research['catalyst']=max(research.get('catalyst') or 0,parts['catalyst']);provenance['catalyst']='Official dated event; direction unknown'
     if market[0] and validated:
+        a['contracts']=[]
         cs=[]
         for c in d.get('broker_contracts',[]):
             if c['type']!=a['direction']:continue
