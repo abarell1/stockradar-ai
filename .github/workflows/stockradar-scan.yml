@@ -22,6 +22,7 @@ jobs:
       - name: Scan watchlist
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+          TRADIER_TOKEN: ${{ secrets.TRADIER_TOKEN }}
         run: python -u scan.py
       - name: Save scan results
         run: |
